@@ -122,28 +122,32 @@ export async function GET() {
       }
     }
 
-    const byRole = Array.from(roleBuckets.entries()).map(([jobRole, data]) => {
-      const avgMid = Math.round(
-        data.mids.reduce((acc, v) => acc + v, 0) / data.mids.length
-      );
-      return {
-        jobRole,
-        count: data.mids.length,
-        minSalary: Math.min(...data.mins),
-        maxSalary: Math.max(...data.maxes),
-        averageMidpoint: avgMid,
-      };
-    });
+    const MIN_K_ANONYMITY = 3;
 
-    const byIndustry = Array.from(industryBuckets.entries()).map(
-      ([industry, data]) => ({
+    const byRole = Array.from(roleBuckets.entries())
+      .filter(([, data]) => data.mids.length >= MIN_K_ANONYMITY)
+      .map(([jobRole, data]) => {
+        const avgMid = Math.round(
+          data.mids.reduce((acc, v) => acc + v, 0) / data.mids.length
+        );
+        return {
+          jobRole,
+          count: data.mids.length,
+          minSalary: Math.min(...data.mins),
+          maxSalary: Math.max(...data.maxes),
+          averageMidpoint: avgMid,
+        };
+      });
+
+    const byIndustry = Array.from(industryBuckets.entries())
+      .filter(([, data]) => data.count >= MIN_K_ANONYMITY)
+      .map(([industry, data]) => ({
         industry,
         count: data.count,
         averageMidpoint: Math.round(
           data.mids.reduce((acc, v) => acc + v, 0) / data.mids.length
         ),
-      })
-    );
+      }));
 
     const allMids = publicEntries
       .filter(

@@ -28,13 +28,30 @@ export async function GET() {
     const authResult = await requireAuth();
     if (!authResult.ok) return authResult.response;
 
-    const { userId, user, db } = authResult.ctx;
-    if (!user) {
-      return apiError("User account not found.", 404, "NOT_FOUND");
-    }
+    const { userId, user, email, role, session, db } = authResult.ctx;
+    const safeUser = user
+      ? sanitizeUser(user)
+      : {
+          id: userId,
+          email: email || session.user.email || "",
+          role,
+          emailVerified: Boolean(session.user.isEmailVerified),
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          lastLoginAt: null,
+        };
 
     const profile =
-      db.userProfiles.find((p) => p.userId === userId) ?? null;
+      db.userProfiles.find((p) => p.userId === userId) ?? {
+        id: `profile-${userId}`,
+        userId,
+        firstName: session.user.firstName || "Trust",
+        lastName: session.user.lastName || "Member",
+        displayName: session.user.name || undefined,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+      };
 
     const consentDefaults = db.consentRecords.filter(
       (c) => c.userId === userId
@@ -44,7 +61,7 @@ export async function GET() {
     );
 
     return apiSuccess({
-      user: sanitizeUser(user, profile),
+      user: user ? sanitizeUser(user, profile) : safeUser,
       profile,
       preferences: {
         emailAlerts: true,
