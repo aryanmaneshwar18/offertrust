@@ -63,7 +63,10 @@ function getStageMeta(stage: ProcessingStage) {
 }
 
 function resolveSafeUploadPath(storagePath: string): string {
-  const uploadsRoot = path.resolve(process.cwd(), 'data', 'uploads');
+  const uploadsRoot =
+    process.env.VERCEL === '1'
+      ? path.resolve('/tmp/offertrust-uploads')
+      : path.resolve(process.cwd(), 'data', 'uploads');
   const resolved = path.isAbsolute(storagePath)
     ? path.resolve(storagePath)
     : path.resolve(process.cwd(), storagePath);

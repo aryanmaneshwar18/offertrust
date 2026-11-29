@@ -118,9 +118,14 @@ export async function POST(request: NextRequest) {
 
     const documentId = crypto.randomUUID();
     const storedFileName = `${documentId}.${mimeSpec.ext}`;
-    const uploadsDir = path.join(process.cwd(), 'data', 'uploads');
+    const isVercel = process.env.VERCEL === '1';
+    const uploadsDir = isVercel
+      ? '/tmp/offertrust-uploads'
+      : path.join(process.cwd(), 'data', 'uploads');
     const absoluteTargetPath = path.join(uploadsDir, storedFileName);
-    const relativeStoragePath = path.join('data', 'uploads', storedFileName);
+    const relativeStoragePath = isVercel
+      ? path.join('/tmp/offertrust-uploads', storedFileName)
+      : path.join('data', 'uploads', storedFileName);
 
     await fsp.mkdir(uploadsDir, { recursive: true });
     await fsp.writeFile(absoluteTargetPath, buffer);
