@@ -1,5 +1,7 @@
 "use client";
 
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
+
 import {
   useCallback,
   useEffect,
@@ -626,6 +628,7 @@ export default function AppLayout({ children }: { children: ReactNode }) {
             </div>
 
             {/* User Dropdown */}
+            <ThemeToggle />
             <div ref={userMenuRef} className="relative">
               <button
                 type="button"

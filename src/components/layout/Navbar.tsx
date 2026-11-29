@@ -12,6 +12,7 @@ import {
   ShieldCheckIcon,
   XIcon,
 } from "@/components/layout/Icons";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
 interface NavItem {
   label: string;
@@ -95,6 +96,7 @@ export function Navbar() {
 
         {/* Desktop Actions */}
         <div className="hidden items-center gap-3 md:flex">
+          <ThemeToggle />
           {isLoading ? (
             <div className="h-9 w-36 animate-pulse rounded-lg bg-[#101B2D]" />
           ) : isAuthenticated && user ? (

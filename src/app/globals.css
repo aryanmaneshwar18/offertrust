@@ -208,3 +208,47 @@
     animation: none;
   }
 }
+
+/* Light Theme Support (toggled via html.light) */
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  background-color: #f4f7fb !important;
+  color: #0f172a !important;
+}
+
+html.light .glass,
+html.light .glass-strong {
+  background-color: rgba(255, 255, 255, 0.86) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+}
+
+html.light [class*="bg-[#080D18]"] {
+  background-color: #f4f7fb !important;
+}
+
+html.light [class*="bg-[#101B2D]"] {
+  background-color: #ffffff !important;
+}
+
+html.light [class*="border-[#19283C]"] {
+  border-color: #dce4f0 !important;
+}
+
+html.light [class*="text-[#EAF0F8]"] {
+  color: #0f172a !important;
+}
+
+/* Smooth GPU-composited UI transitions */
+@media (prefers-reduced-motion: no-preference) {
+  a,
+  button,
+  [role="button"] {
+    transition-property: color, background-color, border-color, transform, box-shadow, opacity;
+    transition-duration: 180ms;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}

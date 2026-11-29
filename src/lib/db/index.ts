@@ -122,22 +122,32 @@ function matchesPredicate<T extends object>(
   return true;
 }
 
+let cachedDb: DatabaseSchema | null = null;
+let cachedDbPath: string | null = null;
+
 /**
- * Reads the entire JSON database from disk, initializing an empty database
- * file if one does not yet exist.
+ * Reads the entire JSON database from disk (with in-memory cache for speed),
+ * initializing an empty database file if one does not yet exist.
  */
 export async function readDb(): Promise<DatabaseSchema> {
   const filePath = getDbFilePath();
+  if (cachedDb && cachedDbPath === filePath) {
+    return cachedDb;
+  }
 
   try {
     const raw = await fsp.readFile(filePath, 'utf8');
     const parsed = JSON.parse(raw) as Partial<DatabaseSchema>;
-    return normalizeDatabase(parsed);
+    cachedDb = normalizeDatabase(parsed);
+    cachedDbPath = filePath;
+    return cachedDb;
   } catch (err) {
     const nodeErr = err as NodeJS.ErrnoException;
     if (nodeErr?.code === 'ENOENT') {
       const empty = createEmptyDatabase();
       await writeAtomic(filePath, JSON.stringify(empty, null, 2));
+      cachedDb = empty;
+      cachedDbPath = filePath;
       return empty;
     }
     throw err;
@@ -152,6 +162,8 @@ export async function writeDb(data: DatabaseSchema): Promise<void> {
     const filePath = getDbFilePath();
     const normalized = normalizeDatabase(data);
     await writeAtomic(filePath, JSON.stringify(normalized, null, 2));
+    cachedDb = normalized;
+    cachedDbPath = filePath;
   });
 }
 
