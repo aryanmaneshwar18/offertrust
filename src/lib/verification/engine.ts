@@ -1,5 +1,4 @@
 import { promises as fsp } from 'node:fs';
-import path from 'node:path';
 import { ApiException } from '@/lib/api/response';
 import {
   findRecord,
@@ -29,6 +28,7 @@ import {
   normalizeText,
 } from './fingerprint';
 import { calculateRisk } from './risk-scorer';
+import { resolveSafeUploadPath } from './upload-storage';
 import {
   PROCESSING_STAGES,
   type DomainAnalysis,
@@ -60,22 +60,6 @@ function getStageMeta(stage: ProcessingStage) {
     label: stage,
     description: '',
   };
-}
-
-function resolveSafeUploadPath(storagePath: string): string {
-  const uploadsRoot =
-    process.env.VERCEL === '1'
-      ? path.resolve('/tmp/offertrust-uploads')
-      : path.resolve(process.cwd(), 'data', 'uploads');
-  const resolved = path.isAbsolute(storagePath)
-    ? path.resolve(storagePath)
-    : path.resolve(process.cwd(), storagePath);
-
-  if (resolved.startsWith(uploadsRoot + path.sep) || resolved === uploadsRoot) {
-    return resolved;
-  }
-
-  return path.resolve(uploadsRoot, path.basename(storagePath));
 }
 
 function extractPrintableFallbackText(buffer: Buffer): string {
@@ -799,6 +783,7 @@ export async function processDocument(documentId: string): Promise<VerificationR
       } else if (
         registryResult.companyVerified &&
         registryResult.domainVerified &&
+        registryResult.recruiterVerified &&
         level === 'low'
       ) {
         status = 'verified';

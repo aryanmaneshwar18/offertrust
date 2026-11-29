@@ -1,5 +1,4 @@
 import { promises as fsp } from 'node:fs';
-import path from 'node:path';
 import type { NextRequest } from 'next/server';
 import { apiSuccess, handleApiError } from '@/lib/api/response';
 import { deleteRecord, insertRecord, readDb } from '@/lib/db/index';
@@ -10,6 +9,7 @@ import {
   sanitizeDocument,
   sanitizeFingerprint,
 } from '@/lib/verification/document-access';
+import { resolveSafeUploadPath } from '@/lib/verification/upload-storage';
 
 interface RouteContext {
   params: Promise<{ id: string }>;
@@ -54,6 +54,15 @@ export async function DELETE(request: NextRequest, context: RouteContext) {
 
     const db = await readDb();
 
+    const uploadPath = resolveSafeUploadPath(doc.storagePath);
+    try {
+      await fsp.unlink(uploadPath);
+    } catch (error) {
+      if (!(error instanceof Error && 'code' in error && error.code === 'ENOENT')) {
+        throw error;
+      }
+    }
+
     // Remove associated fingerprint, analysis, and report records
     const fingerprints = db.documentFingerprints.filter((fp) => fp.documentId === doc.id);
     for (const fp of fingerprints) {
@@ -68,13 +77,6 @@ export async function DELETE(request: NextRequest, context: RouteContext) {
     const reports = db.verificationReports.filter((r) => r.documentId === doc.id);
     for (const r of reports) {
       await deleteRecord('verificationReports', r.id);
-    }
-
-    // Safely delete file inside data/uploads if it exists
-    const uploadsRoot = path.resolve(process.cwd(), 'data', 'uploads');
-    const candidatePath = path.resolve(process.cwd(), doc.storagePath);
-    if (candidatePath.startsWith(uploadsRoot + path.sep)) {
-      await fsp.unlink(candidatePath).catch(() => undefined);
     }
 
     await deleteRecord('documents', doc.id);

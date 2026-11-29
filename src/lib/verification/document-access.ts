@@ -1,7 +1,7 @@
 import type { Session } from 'next-auth';
 import { ApiException } from '@/lib/api/response';
 import { auth } from '@/lib/auth';
-import { findRecord } from '@/lib/db/index';
+import { readDb } from '@/lib/db/index';
 import type { Document, DocumentFingerprint } from '@/lib/db/types';
 
 export type SafeDocument = Omit<Document, 'storagePath'>;
@@ -42,7 +42,42 @@ export async function requireSession(): Promise<Session & { user: NonNullable<Se
   if (!session?.user?.id) {
     throw new ApiException('Authentication required.', 401, 'UNAUTHORIZED');
   }
-  return session as Session & { user: NonNullable<Session['user']> };
+
+  const db = await readDb();
+  const user =
+    db.users.find((item) => item.id === session.user.id) ??
+    db.users.find(
+      (item) =>
+        item.email.toLowerCase() === (session.user.email ?? '').toLowerCase()
+    );
+
+  if (!user) {
+    throw new ApiException('Authenticated account no longer exists.', 401, 'UNAUTHORIZED');
+  }
+  if (!user.isActive) {
+    throw new ApiException(
+      'Your account has been deactivated. Contact an administrator.',
+      403,
+      'ACCOUNT_INACTIVE'
+    );
+  }
+
+  return {
+    ...session,
+    user: {
+      ...session.user,
+      id: user.id,
+      email: user.email,
+      role: user.role,
+    },
+  };
+}
+
+export function canAccessDocument(
+  doc: Pick<Document, 'uploadedBy'>,
+  user: Pick<NonNullable<Session['user']>, 'id' | 'role'> | null | undefined
+): boolean {
+  return doc.uploadedBy === user?.id || user?.role === 'admin';
 }
 
 export async function getAuthorizedDocument(
@@ -54,14 +89,13 @@ export async function getAuthorizedDocument(
     throw new ApiException('Document ID is required.', 400, 'INVALID_DOCUMENT_ID');
   }
 
-  const doc = await findRecord('documents', { id: cleanId });
+  const db = await readDb();
+  const doc = db.documents.find((item) => item.id === cleanId) ?? null;
   if (!doc) {
     throw new ApiException('Document not found.', 404, 'DOCUMENT_NOT_FOUND');
   }
 
-  const isOwner = doc.uploadedBy === session.user?.id;
-  const isAdmin = session.user?.role === 'admin';
-  if (!isOwner && !isAdmin) {
+  if (!canAccessDocument(doc, session.user)) {
     throw new ApiException(
       'You do not have permission to access this document.',
       403,

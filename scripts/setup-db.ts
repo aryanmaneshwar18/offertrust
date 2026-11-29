@@ -32,11 +32,13 @@ async function main(): Promise<void> {
     console.log(`  - ${collection}: ${count}`);
   }
 
-  console.log('\nDemo Accounts (Password: Demo@2024!):');
-  console.log('  - candidate@demo.com (Alex Rivera | candidate)');
-  console.log('  - hr@demo.com        (Sarah Chen  | hr)');
-  console.log('  - company@demo.com   (James Mitchell | company)');
-  console.log('  - admin@demo.com     (Priya Sharma | admin)');
+  if (process.env.NODE_ENV !== 'production' && process.env.VERCEL !== '1') {
+    console.log('\nDemo Accounts (Password: Demo@2024!):');
+    console.log('  - candidate@demo.com (Alex Rivera | candidate)');
+    console.log('  - hr@demo.com        (Sarah Chen  | hr)');
+    console.log('  - company@demo.com   (James Mitchell | company)');
+    console.log('  - admin@demo.com     (Priya Sharma | admin)');
+  }
 }
 
 main()

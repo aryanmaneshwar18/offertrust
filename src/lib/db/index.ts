@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { promises as fsp } from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import type { CollectionName, CollectionRecord, DatabaseSchema } from './types';
 
@@ -13,14 +14,10 @@ export function getDbFilePath(): string {
   if (configured) {
     return path.isAbsolute(configured)
       ? configured
-      : path.join(process.cwd(), configured);
+      : path.join(/*turbopackIgnore: true*/ process.cwd(), configured);
   }
-  if (process.env.VERCEL === '1') {
-    const tmpDb = '/tmp/offertrust-db.json';
-    if (!fs.existsSync(tmpDb) && fs.existsSync(DEFAULT_DB_FILE)) {
-      fs.copyFileSync(DEFAULT_DB_FILE, tmpDb);
-    }
-    return tmpDb;
+  if (process.env.NODE_ENV === 'production' || process.env.VERCEL === '1') {
+    return path.join(os.tmpdir(), 'offertrust-db.json');
   }
   return DEFAULT_DB_FILE;
 }
@@ -136,7 +133,7 @@ export async function readDb(): Promise<DatabaseSchema> {
   }
 
   try {
-    const raw = await fsp.readFile(filePath, 'utf8');
+    const raw = await fsp.readFile(/*turbopackIgnore: true*/ filePath, 'utf8');
     const parsed = JSON.parse(raw) as Partial<DatabaseSchema>;
     cachedDb = normalizeDatabase(parsed);
     cachedDbPath = filePath;

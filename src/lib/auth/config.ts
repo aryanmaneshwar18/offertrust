@@ -3,7 +3,18 @@ import type { UserRole } from "./types";
 import "./types";
 
 export const authSecret =
-  process.env.AUTH_SECRET ?? process.env.NEXTAUTH_SECRET ?? "offertrust-dev-fallback-secret-change-me";
+  resolveAuthSecret(process.env);
+
+export function resolveAuthSecret(env: NodeJS.ProcessEnv): string {
+  const configuredSecret = env.AUTH_SECRET?.trim() || env.NEXTAUTH_SECRET?.trim();
+  if (configuredSecret) return configuredSecret;
+
+  if (env.NODE_ENV === "production") {
+    throw new Error("AUTH_SECRET or NEXTAUTH_SECRET must be configured in production.");
+  }
+
+  return "offertrust-dev-fallback-secret-change-me";
+}
 
 export const authConfig: NextAuthConfig = {
   secret: authSecret,

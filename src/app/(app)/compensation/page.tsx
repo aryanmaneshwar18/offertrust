@@ -47,24 +47,11 @@ import type {
   CompensationType,
   ConsentRecord,
 } from "@/lib/db/types";
+import { MIN_K_ANONYMITY } from "@/lib/compensation/market-stats";
 import { formatCurrency, formatDate } from "@/lib/utils";
 
 interface UserCompRecord extends CompensationRecord {
   consent: ConsentRecord | null;
-}
-
-interface AnonymizedBenchmark {
-  benchmarkId: string;
-  jobRole: string | null;
-  industry: string | null;
-  location: string | null;
-  experienceYears: number | null;
-  companyName: string | null;
-  salaryMin: number | null;
-  salaryMax: number | null;
-  currency: string;
-  compensationType: string;
-  createdAt: string;
 }
 
 interface RoleBucket {
@@ -73,12 +60,16 @@ interface RoleBucket {
   minSalary: number;
   maxSalary: number;
   averageMidpoint: number;
+  currency: string;
+  compensationType: CompensationType;
 }
 
 interface IndustryBucket {
   industry: string;
   count: number;
   averageMidpoint: number;
+  currency: string;
+  compensationType: CompensationType;
 }
 
 interface CompensationPayload {
@@ -87,9 +78,9 @@ interface CompensationPayload {
     totalPublicBenchmarks: number;
     medianSalary: number | null;
     averageSalary: number | null;
+    currency: string | null;
     byRole: RoleBucket[];
     byIndustry: IndustryBucket[];
-    anonymizedBenchmarks: AnonymizedBenchmark[];
   };
 }
 
@@ -379,118 +370,51 @@ export default function CompensationPage() {
     }));
   }, [data, consentsMap]);
 
-  const roleFilterOptions = useMemo(() => {
-    const roles = new Set<string>();
-    for (const bm of data?.marketStats.anonymizedBenchmarks ?? []) {
-      if (bm.jobRole) roles.add(bm.jobRole);
-    }
-    return [
-      { value: "all", label: "All Consented Roles" },
-      ...Array.from(roles)
+  const searchLower = marketSearch.trim().toLowerCase();
+  const roleFilterOptions = useMemo(
+    () => [
+      { value: "all", label: "All eligible roles" },
+      ...Array.from(new Set(data?.marketStats.byRole.map((item) => item.jobRole) ?? []))
         .sort()
-        .map((r) => ({ value: r, label: r })),
-    ];
-  }, [data]);
-
-  const industryFilterOptions = useMemo(() => {
-    const industries = new Set<string>();
-    for (const bm of data?.marketStats.anonymizedBenchmarks ?? []) {
-      if (bm.industry) industries.add(bm.industry);
-    }
-    return [
-      { value: "all", label: "All Industries" },
-      ...Array.from(industries)
+        .map((role) => ({ value: role, label: role })),
+    ],
+    [data]
+  );
+  const industryFilterOptions = useMemo(
+    () => [
+      { value: "all", label: "All eligible industries" },
+      ...Array.from(
+        new Set(data?.marketStats.byIndustry.map((item) => item.industry) ?? [])
+      )
         .sort()
-        .map((i) => ({ value: i, label: i })),
-    ];
-  }, [data]);
-
-  const filteredBenchmarks = useMemo(() => {
-    const list = data?.marketStats.anonymizedBenchmarks ?? [];
-    const q = marketSearch.trim().toLowerCase();
-    return list.filter((bm) => {
-      if (roleFilter !== "all" && bm.jobRole !== roleFilter) return false;
-      if (industryFilter !== "all" && bm.industry !== industryFilter)
-        return false;
-      if (!q) return true;
-      return (
-        (bm.jobRole ?? "").toLowerCase().includes(q) ||
-        (bm.industry ?? "").toLowerCase().includes(q) ||
-        (bm.location ?? "").toLowerCase().includes(q) ||
-        (bm.companyName ?? "").toLowerCase().includes(q)
-      );
-    });
-  }, [data, marketSearch, roleFilter, industryFilter]);
-
-  const { chartByRole, chartByIndustry, filteredMedian, filteredAverage } =
-    useMemo(() => {
-      const roleMap = new Map<
-        string,
-        { mins: number[]; maxes: number[]; mids: number[] }
-      >();
-      const indMap = new Map<string, { mids: number[]; count: number }>();
-      const mids: number[] = [];
-
-      for (const bm of filteredBenchmarks) {
-        if (bm.salaryMin === null || bm.salaryMax === null) continue;
-        const mid = Math.round((bm.salaryMin + bm.salaryMax) / 2);
-        mids.push(mid);
-
-        if (bm.jobRole) {
-          const b = roleMap.get(bm.jobRole) ?? { mins: [], maxes: [], mids: [] };
-          b.mins.push(bm.salaryMin);
-          b.maxes.push(bm.salaryMax);
-          b.mids.push(mid);
-          roleMap.set(bm.jobRole, b);
-        }
-
-        if (bm.industry) {
-          const ind = indMap.get(bm.industry) ?? { mids: [], count: 0 };
-          ind.mids.push(mid);
-          ind.count += 1;
-          indMap.set(bm.industry, ind);
-        }
-      }
-
-      const sortedMids = [...mids].sort((a, b) => a - b);
-      const median =
-        sortedMids.length > 0
-          ? sortedMids[Math.floor(sortedMids.length / 2)]
-          : null;
-      const average =
-        sortedMids.length > 0
-          ? Math.round(sortedMids.reduce((a, b) => a + b, 0) / sortedMids.length)
-          : null;
-
-      const byRole: RoleBucket[] = Array.from(roleMap.entries()).map(
-        ([roleName, d]) => ({
-          jobRole: roleName,
-          count: d.mids.length,
-          minSalary: Math.min(...d.mins),
-          maxSalary: Math.max(...d.maxes),
-          averageMidpoint: Math.round(
-            d.mids.reduce((a, b) => a + b, 0) / d.mids.length
-          ),
-        })
-      );
-
-      const byIndustry: IndustryBucket[] = Array.from(indMap.entries()).map(
-        ([indName, d]) => ({
-          industry: indName,
-          count: d.count,
-          averageMidpoint: Math.round(
-            d.mids.reduce((a, b) => a + b, 0) / d.mids.length
-          ),
-        })
-      );
-
-      return {
-        chartByRole: byRole,
-        chartByIndustry: byIndustry,
-        filteredMedian: median,
-        filteredAverage: average,
-      };
-    }, [filteredBenchmarks]);
+        .map((industry) => ({ value: industry, label: industry })),
+    ],
+    [data]
+  );
+  const chartByRole = useMemo(
+    () =>
+      (data?.marketStats.byRole ?? []).filter(
+        (item) =>
+          (roleFilter === "all" || item.jobRole === roleFilter) &&
+          item.jobRole.toLowerCase().includes(searchLower)
+      ).map((item) => ({
+        ...item,
+        chartLabel: `${item.jobRole} · ${item.currency} ${item.compensationType}`,
+      })),
+    [data, roleFilter, searchLower]
+  );
+  const chartByIndustry = useMemo(
+    () =>
+      (data?.marketStats.byIndustry ?? []).filter(
+        (item) =>
+          (industryFilter === "all" || item.industry === industryFilter) &&
+          item.industry.toLowerCase().includes(searchLower)
+      ).map((item) => ({
+        ...item,
+        chartLabel: `${item.industry} · ${item.currency} ${item.compensationType}`,
+      })),
+    [data, industryFilter, searchLower]
+  );
 
   if (loading) {
     return (
@@ -519,7 +443,7 @@ export default function CompensationPage() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <Badge variant="active" dot size="sm">
-            Zero-Knowledge Privacy Architecture
+            Privacy-by-Default Compensation
           </Badge>
           <h1 className="mt-2 text-2xl font-bold tracking-tight text-offwhite sm:text-3xl">
             Compensation Intelligence & Vault
@@ -727,7 +651,7 @@ export default function CompensationPage() {
                       className="mt-0.5 shrink-0 text-emerald"
                     />
                     <p className="text-sm text-offwhite/85">
-                      All market insights are anonymized and aggregated only from records with active explicit consent.
+                      Only active, non-demo consented records contribute. No individual compensation records are exposed, and every published cohort contains at least {MIN_K_ANONYMITY} people.
                     </p>
                   </div>
                 </Card>
@@ -736,13 +660,13 @@ export default function CompensationPage() {
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
                   <Card accent="cyan">
                     <p className="text-xs font-medium uppercase tracking-wider text-offwhite/55">
-                      Consented Benchmarks
+                      Records in Eligible Cohorts
                     </p>
                     <p className="mt-2 font-mono text-3xl font-bold text-offwhite">
-                      {filteredBenchmarks.length}
+                      {data.marketStats.totalPublicBenchmarks}
                     </p>
                     <p className="mt-1 text-xs text-offwhite/55">
-                      Of {data.marketStats.totalPublicBenchmarks} total public records
+                      Individual records are never returned
                     </p>
                   </Card>
                   <Card accent="emerald">
@@ -750,12 +674,15 @@ export default function CompensationPage() {
                       Median Midpoint
                     </p>
                     <p className="mt-2 font-mono text-3xl font-bold text-emerald">
-                      {filteredMedian !== null
-                        ? formatCurrency(filteredMedian)
+                      {data.marketStats.medianSalary !== null
+                        ? formatCurrency(
+                            data.marketStats.medianSalary,
+                            data.marketStats.currency ?? "USD"
+                          )
                         : "—"}
                     </p>
                     <p className="mt-1 text-xs text-offwhite/55">
-                      Across active filtered benchmarks
+                      At least 3 comparable active records
                     </p>
                   </Card>
                   <Card accent="none">
@@ -763,12 +690,15 @@ export default function CompensationPage() {
                       Average Midpoint
                     </p>
                     <p className="mt-2 font-mono text-3xl font-bold text-cyan">
-                      {filteredAverage !== null
-                        ? formatCurrency(filteredAverage)
+                      {data.marketStats.averageSalary !== null
+                        ? formatCurrency(
+                            data.marketStats.averageSalary,
+                            data.marketStats.currency ?? "USD"
+                          )
                         : "—"}
                     </p>
                     <p className="mt-1 text-xs text-offwhite/55">
-                      Mean compensation band midpoint
+                      Same currency and pay period only
                     </p>
                   </Card>
                 </div>
@@ -779,7 +709,7 @@ export default function CompensationPage() {
                     <SearchBar
                       value={marketSearch}
                       onChange={setMarketSearch}
-                      placeholder="Search roles, industries, locations..."
+                      placeholder="Search published roles or industries..."
                     />
                     <Select
                       value={roleFilter}
@@ -794,13 +724,16 @@ export default function CompensationPage() {
                       aria-label="Filter by industry"
                     />
                   </div>
+                  <p className="mt-2 text-xs text-offwhite/55">
+                    Role and industry filters apply to their respective aggregate charts.
+                  </p>
                 </Card>
 
-                {filteredBenchmarks.length === 0 ? (
+                {chartByRole.length === 0 && chartByIndustry.length === 0 ? (
                   <EmptyState
                     icon={<BarChartIcon size={24} />}
-                    title="No consented market benchmarks match"
-                    description="Adjust your filters or opt a compensation record into anonymized aggregation from My Records."
+                    title="No eligible market aggregates match"
+                    description="Each published role or industry group needs at least 3 active, consented non-demo records. Adjust your filters or add consented records."
                   />
                 ) : (
                   <>
@@ -826,7 +759,7 @@ export default function CompensationPage() {
                                   margin={{ top: 10, right: 16, left: 8, bottom: 20 }}
                                 >
                                   <XAxis
-                                    dataKey="jobRole"
+                                    dataKey="chartLabel"
                                     stroke="#8899AA"
                                     fontSize={11}
                                     tickLine={false}
@@ -838,7 +771,7 @@ export default function CompensationPage() {
                                     tickLine={false}
                                     axisLine={{ stroke: "#19283C" }}
                                     tickFormatter={(val: number) =>
-                                      `$${Math.round(val / 1000)}k`
+                                      `${Math.round(val / 1000)}k`
                                     }
                                   />
                                   <Tooltip
@@ -861,7 +794,7 @@ export default function CompensationPage() {
                         <CardHeader>
                           <CardTitle>Distribution by Industry</CardTitle>
                           <CardDescription>
-                            Share of consented records per industry
+                            Share of eligible records per industry, currency, and pay period
                           </CardDescription>
                         </CardHeader>
                         <CardContent>
@@ -877,7 +810,7 @@ export default function CompensationPage() {
                                     <Pie
                                       data={chartByIndustry}
                                       dataKey="count"
-                                      nameKey="industry"
+                                      nameKey="chartLabel"
                                       cx="50%"
                                       cy="50%"
                                       innerRadius={48}
@@ -886,7 +819,7 @@ export default function CompensationPage() {
                                     >
                                       {chartByIndustry.map((entry, idx) => (
                                         <Cell
-                                          key={entry.industry}
+                                          key={entry.chartLabel}
                                           fill={
                                             PIE_COLORS[idx % PIE_COLORS.length]
                                           }
@@ -901,7 +834,7 @@ export default function CompensationPage() {
                               <div className="space-y-1.5">
                                 {chartByIndustry.map((item, idx) => (
                                   <div
-                                    key={item.industry}
+                                    key={item.chartLabel}
                                     className="flex items-center justify-between text-xs"
                                   >
                                     <span className="flex items-center gap-2 text-offwhite/80">
@@ -912,11 +845,15 @@ export default function CompensationPage() {
                                             PIE_COLORS[idx % PIE_COLORS.length],
                                         }}
                                       />
-                                      {item.industry}
+                                      {item.chartLabel}
                                     </span>
                                     <span className="font-mono text-offwhite/65">
                                       {item.count} •{" "}
-                                      {formatCurrency(item.averageMidpoint)}
+                                      {formatCurrency(
+                                        item.averageMidpoint,
+                                        item.currency
+                                      )}{" "}
+                                      {item.compensationType}
                                     </span>
                                   </div>
                                 ))}
@@ -927,46 +864,90 @@ export default function CompensationPage() {
                       </Card>
                     </div>
 
-                    {/* Anonymized Benchmark List */}
+                    {/* Only cohort-level aggregates are shown; no person-level rows are returned. */}
                     <Card>
                       <CardHeader>
-                        <CardTitle>Anonymized Consented Entries</CardTitle>
+                        <CardTitle>K-anonymous Salary Cohorts</CardTitle>
                         <CardDescription>
-                          Only fields permitted by each contributor&apos;s active consent policy are shown
+                          Groups smaller than {MIN_K_ANONYMITY} are suppressed. Values are grouped by role or industry, currency, and pay period.
                         </CardDescription>
                       </CardHeader>
                       <CardContent>
-                        <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-                          {filteredBenchmarks.map((bm) => (
-                            <div
-                              key={bm.benchmarkId}
-                              className="flex items-center justify-between gap-4 rounded-xl border border-offwhite/10 bg-navy/60 p-4"
-                            >
-                              <div className="min-w-0 space-y-1">
-                                <p className="truncate text-sm font-semibold text-offwhite">
-                                  {bm.jobRole ?? "Role Redacted"}
-                                </p>
-                                <p className="truncate text-xs text-offwhite/60">
-                                  {bm.companyName ?? "Company Anonymized"} •{" "}
-                                  {bm.industry ?? "Industry Hidden"} •{" "}
-                                  {bm.location ?? "Location Hidden"}
-                                  {bm.experienceYears !== null
-                                    ? ` • ${bm.experienceYears} yrs`
-                                    : ""}
-                                </p>
-                              </div>
-                              <div className="shrink-0 text-right">
-                                <p className="font-mono text-sm font-bold text-emerald">
-                                  {bm.salaryMin !== null && bm.salaryMax !== null
-                                    ? `${formatCurrency(bm.salaryMin, bm.currency)} – ${formatCurrency(bm.salaryMax, bm.currency)}`
-                                    : "Range Hidden"}
-                                </p>
-                                <p className="font-mono text-[10px] uppercase text-offwhite/45">
-                                  {bm.compensationType}
-                                </p>
-                              </div>
+                        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                          <div>
+                            <h3 className="mb-2 text-sm font-semibold text-offwhite">
+                              By role
+                            </h3>
+                            <div className="overflow-x-auto">
+                              <table className="w-full text-left text-sm">
+                                <caption className="sr-only">
+                                  Published salary aggregates by role
+                                </caption>
+                                <thead className="text-xs text-offwhite/60">
+                                  <tr>
+                                    <th scope="col" className="py-2 pr-3">Role</th>
+                                    <th scope="col" className="py-2 pr-3">Cohort</th>
+                                    <th scope="col" className="py-2">Salary band</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  {chartByRole.length === 0 ? (
+                                    <tr>
+                                      <td colSpan={3} className="py-3 text-offwhite/55">
+                                        No role cohorts meet the privacy threshold.
+                                      </td>
+                                    </tr>
+                                  ) : chartByRole.map((item) => (
+                                    <tr key={`${item.jobRole}-${item.currency}-${item.compensationType}`} className="border-t border-offwhite/10">
+                                      <th scope="row" className="py-2 pr-3 font-medium text-offwhite">{item.jobRole}</th>
+                                      <td className="py-2 pr-3 text-offwhite/75">{item.count}</td>
+                                      <td className="py-2 text-offwhite/75">
+                                        {formatCurrency(item.minSalary, item.currency)} – {formatCurrency(item.maxSalary, item.currency)}{" "}
+                                        <span className="text-xs text-offwhite/55">{item.compensationType}</span>
+                                      </td>
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
                             </div>
-                          ))}
+                          </div>
+                          <div>
+                            <h3 className="mb-2 text-sm font-semibold text-offwhite">
+                              By industry
+                            </h3>
+                            <div className="overflow-x-auto">
+                              <table className="w-full text-left text-sm">
+                                <caption className="sr-only">
+                                  Published salary aggregates by industry
+                                </caption>
+                                <thead className="text-xs text-offwhite/60">
+                                  <tr>
+                                    <th scope="col" className="py-2 pr-3">Industry</th>
+                                    <th scope="col" className="py-2 pr-3">Cohort</th>
+                                    <th scope="col" className="py-2">Average midpoint</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  {chartByIndustry.length === 0 ? (
+                                    <tr>
+                                      <td colSpan={3} className="py-3 text-offwhite/55">
+                                        No industry cohorts meet the privacy threshold.
+                                      </td>
+                                    </tr>
+                                  ) : chartByIndustry.map((item) => (
+                                    <tr key={`${item.industry}-${item.currency}-${item.compensationType}`} className="border-t border-offwhite/10">
+                                      <th scope="row" className="py-2 pr-3 font-medium text-offwhite">{item.industry}</th>
+                                      <td className="py-2 pr-3 text-offwhite/75">{item.count}</td>
+                                      <td className="py-2 text-offwhite/75">
+                                        {formatCurrency(item.averageMidpoint, item.currency)}{" "}
+                                        <span className="text-xs text-offwhite/55">{item.compensationType}</span>
+                                      </td>
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
                         </div>
                       </CardContent>
                     </Card>

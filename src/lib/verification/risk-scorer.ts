@@ -8,6 +8,20 @@ const SEVERITY_WEIGHTS: Record<Finding['severity'], number> = {
   info: 0,
 };
 
+export function normalizeRiskScore(
+  riskScore: number | null | undefined,
+  fallback = 0
+): number {
+  const score =
+    typeof riskScore === 'number' && Number.isFinite(riskScore)
+      ? riskScore
+      : Number.isFinite(fallback)
+        ? fallback
+        : 0;
+  const percentage = score >= 0 && score <= 1 ? score * 100 : score;
+  return Math.round(Math.min(100, Math.max(0, percentage)));
+}
+
 /**
  * Calculates a normalized risk score (0.0 - 1.0), risk level, and executive summary
  * from verification findings.
@@ -66,7 +80,7 @@ export function calculateRisk(findings: Finding[]): {
   } else if (level === 'medium') {
     summary = `MODERATE RISK (${Math.round(score * 100)}/100): ${mediumCount + lowCount + highCount} verification warning(s) require manual review before accepting this offer.`;
   } else {
-    summary = `LOW RISK (${Math.round(score * 100)}/100): No severe fraud indicators detected across domain, content, and integrity checks.`;
+    summary = `LOW RISK (${Math.round(score * 100)}/100): No severe fraud indicators detected across domain, content, and integrity checks. This is a triage signal, not proof of authenticity; independently confirm the employer and recruiter before acting.`;
   }
 
   return { score, level, summary };

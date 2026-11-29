@@ -77,6 +77,10 @@ npm run build
 
 ---
 
+## Production Data Isolation
+
+The checked-in JSON database and demo credentials are for local development only. By default, production runtime does not read the sample database, and `seedDatabase()` refuses to seed demo accounts when `NODE_ENV=production` or on Vercel. Production startup requires `AUTH_SECRET` or `NEXTAUTH_SECRET`; it never falls back to the development secret. The JSON store defaults to the platform temporary directory in production; configure `DATABASE_PATH` to a protected, writable persistent location if using this storage adapter. Temporary files on Vercel and Cloud Run are not durable, and uploaded files also need persistent private storage before relying on them for production workflows.
+
 ## Deploy to Google Cloud Run
 
 ```bash

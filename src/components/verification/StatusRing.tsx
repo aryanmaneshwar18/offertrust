@@ -9,6 +9,7 @@ import {
   ShieldCheckIcon,
 } from "@/components/layout/Icons";
 import { cn } from "@/lib/utils";
+import { normalizeRiskScore } from "@/lib/verification/risk-scorer";
 import type { RiskLevel, VerificationStatus } from "@/lib/verification/types";
 
 export interface StatusRingProps {
@@ -31,7 +32,7 @@ const STATUS_CONFIG: Record<
   }
 > = {
   verified: {
-    label: "Verified Authentic",
+    label: "Registry Checks Passed",
     stroke: "#32D583",
     textClass: "text-emerald",
     glowClass: "drop-shadow-[0_0_16px_rgba(50,213,131,0.35)]",
@@ -75,22 +76,11 @@ export function StatusRing({
   const cfg = STATUS_CONFIG[status] ?? STATUS_CONFIG.unable_to_verify;
   const { Icon } = cfg;
 
-  // Normalize riskScore (supports 0..1 from DB or 0..100)
   const normalizedRiskPct =
     typeof riskScore === "number" && Number.isFinite(riskScore)
-      ? Math.max(
-          0,
-          Math.min(100, riskScore <= 1 ? Math.round(riskScore * 100) : Math.round(riskScore))
-        )
-      : status === "verified"
-      ? 8
-      : status === "suspicious"
-      ? 88
-      : 45;
-
-  // Ring fill represents Risk Score when suspicious/review, or Trust Confidence when verified
-  const ringPercentage =
-    status === "verified" ? Math.max(82, 100 - normalizedRiskPct) : normalizedRiskPct;
+      ? normalizeRiskScore(riskScore)
+      : null;
+  const ringPercentage = normalizedRiskPct ?? 0;
 
   const strokeWidth = 10;
   const radius = (size - strokeWidth * 2) / 2;
@@ -101,7 +91,11 @@ export function StatusRing({
     <div
       className={cn("inline-flex flex-col items-center gap-3", className)}
       role="region"
-      aria-label={`Verification verdict: ${cfg.label}, Risk score ${normalizedRiskPct} out of 100`}
+      aria-label={`Verification verdict: ${cfg.label}, ${
+        normalizedRiskPct === null
+          ? "Risk score unavailable"
+          : `Risk score ${normalizedRiskPct} out of 100`
+      }`}
     >
       <div
         className="relative flex items-center justify-center"
@@ -147,8 +141,10 @@ export function StatusRing({
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-3">
           <Icon size={24} className={cn("mb-1", cfg.textClass)} />
           <span className={cn("font-mono text-2xl font-bold leading-none", cfg.textClass)}>
-            {normalizedRiskPct}
-            <span className="text-xs font-normal text-offwhite/50">/100</span>
+            {normalizedRiskPct ?? "—"}
+            {normalizedRiskPct !== null && (
+              <span className="text-xs font-normal text-offwhite/50">/100</span>
+            )}
           </span>
           <span className="mt-1 font-mono text-[10px] uppercase tracking-widest text-offwhite/55">
             Risk Score

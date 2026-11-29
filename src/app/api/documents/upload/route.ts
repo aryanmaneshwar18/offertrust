@@ -9,35 +9,11 @@ import type { Document } from '@/lib/db/types';
 import { generateId } from '@/lib/utils';
 import { requireSession, sanitizeDocument } from '@/lib/verification/document-access';
 import { generateSHA256 } from '@/lib/verification/fingerprint';
-
-const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024; // 10MB
-
-const ALLOWED_MIME_TYPES: Record<string, { ext: string; fileType: string }> = {
-  'application/pdf': { ext: 'pdf', fileType: 'pdf' },
-  'image/png': { ext: 'png', fileType: 'png' },
-  'image/jpeg': { ext: 'jpg', fileType: 'jpg' },
-};
-
-const ALLOWED_EXTENSIONS = new Set(['.pdf', '.png', '.jpg', '.jpeg']);
-
-function matchesMagicBytes(buffer: Buffer, mimeType: string): boolean {
-  if (buffer.byteLength < 4) return false;
-  if (mimeType === 'application/pdf') {
-    return buffer.subarray(0, 4).toString('ascii') === '%PDF';
-  }
-  if (mimeType === 'image/png') {
-    return (
-      buffer[0] === 0x89 &&
-      buffer[1] === 0x50 &&
-      buffer[2] === 0x4e &&
-      buffer[3] === 0x47
-    );
-  }
-  if (mimeType === 'image/jpeg') {
-    return buffer[0] === 0xff && buffer[1] === 0xd8 && buffer[2] === 0xff;
-  }
-  return false;
-}
+import { getUploadDirectory } from '@/lib/verification/upload-storage';
+import {
+  validateUploadMetadata,
+  validateUploadSignature,
+} from '@/lib/verification/upload-validation';
 
 function optionalFormValue(formData: FormData, key: string): string | undefined {
   const value = formData.get(key);
@@ -75,27 +51,7 @@ export async function POST(request: NextRequest) {
       throw new ApiException('A document file is required.', 400, 'FILE_REQUIRED');
     }
 
-    if (uploaded.size <= 0) {
-      throw new ApiException('Uploaded file is empty.', 400, 'EMPTY_FILE');
-    }
-
-    if (uploaded.size > MAX_FILE_SIZE_BYTES) {
-      throw new ApiException(
-        'File exceeds maximum allowed size of 10 MB.',
-        400,
-        'FILE_TOO_LARGE'
-      );
-    }
-
-    const mimeSpec = ALLOWED_MIME_TYPES[uploaded.type];
-    const ext = path.extname(uploaded.name).toLowerCase();
-    if (!mimeSpec || (ext && !ALLOWED_EXTENSIONS.has(ext))) {
-      throw new ApiException(
-        'Unsupported file type. Only PDF, PNG, and JPG files are accepted.',
-        400,
-        'UNSUPPORTED_FILE_TYPE'
-      );
-    }
+    const mimeSpec = validateUploadMetadata(uploaded);
 
     const metadataParsed = uploadDocumentMetadataSchema.parse({
       companyName: optionalFormValue(formData, 'companyName'),
@@ -108,24 +64,19 @@ export async function POST(request: NextRequest) {
     const arrayBuffer = await uploaded.arrayBuffer();
     const buffer = Buffer.from(arrayBuffer);
 
-    if (!matchesMagicBytes(buffer, uploaded.type)) {
-      throw new ApiException(
-        'File signature does not match declared MIME type.',
-        400,
-        'INVALID_FILE_SIGNATURE'
-      );
-    }
+    validateUploadSignature(buffer, uploaded.type, uploaded.size);
 
     const documentId = crypto.randomUUID();
     const storedFileName = `${documentId}.${mimeSpec.ext}`;
-    const isVercel = process.env.VERCEL === '1';
-    const uploadsDir = isVercel
-      ? '/tmp/offertrust-uploads'
-      : path.join(process.cwd(), 'data', 'uploads');
-    const absoluteTargetPath = path.join(uploadsDir, storedFileName);
-    const relativeStoragePath = isVercel
-      ? path.join('/tmp/offertrust-uploads', storedFileName)
-      : path.join('data', 'uploads', storedFileName);
+    const uploadsDir = getUploadDirectory();
+    const absoluteTargetPath = path.join(
+      /*turbopackIgnore: true*/ uploadsDir,
+      storedFileName
+    );
+    const relativeStoragePath =
+      process.env.VERCEL === '1'
+        ? absoluteTargetPath
+        : path.join('data', 'uploads', storedFileName);
 
     await fsp.mkdir(uploadsDir, { recursive: true });
     await fsp.writeFile(absoluteTargetPath, buffer);

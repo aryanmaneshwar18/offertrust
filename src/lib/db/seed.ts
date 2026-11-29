@@ -2466,6 +2466,17 @@ function getCollectionCounts(db: DatabaseSchema): Record<keyof DatabaseSchema, n
 export async function seedDatabase(options: SeedOptions = {}): Promise<SeedResult> {
   const { force = false } = options;
   const dbPath = getDbFilePath();
+
+  if (process.env.NODE_ENV === 'production' || process.env.VERCEL === '1') {
+    const empty = createEmptyDatabase();
+    return {
+      seeded: false,
+      reason: 'Demo data seeding is disabled in production.',
+      dbPath,
+      counts: getCollectionCounts(empty),
+    };
+  }
+
   const existing = await readDb();
 
   if (!force && existing.users.length > 0) {

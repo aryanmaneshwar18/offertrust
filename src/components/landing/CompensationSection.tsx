@@ -143,8 +143,8 @@ export function CompensationSection() {
 
           {/* Right Copy */}
           <div className="order-1 lg:order-2 lg:col-span-6">
-            <Badge variant="verified" size="md" dot>
-              Verified Compensation Intelligence
+            <Badge variant="active" size="md" dot>
+              Consent-Based Compensation Insights
             </Badge>
             <h2
               id="compensation-heading"
@@ -153,27 +153,26 @@ export function CompensationSection() {
               Benchmark real offers with privacy by default
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#EAF0F8]/70">
-              Fake job offers often dangle inflated salaries to lure candidates
-              into paying upfront fees or sharing sensitive identity documents.
-              OfferTrust pairs verified offer benchmarks with explicit, revocable
-              opt-in consent.
+              Unusually high salary claims can be one signal in a suspicious offer.
+              OfferTrust provides context from consented groups only when at least
+              three comparable compensation records are available.
             </p>
 
             <div className="mt-6 space-y-3">
               <div className="flex items-start gap-3">
                 <BarChartIcon size={18} className="mt-0.5 shrink-0 text-[#32D583]" />
                 <p className="text-sm text-[#EAF0F8]/75">
-                  <strong className="text-[#EAF0F8]">Anomaly detection:</strong>{" "}
-                  Compare offered base, equity, and sign-on terms against verified
-                  market percentiles for the same role and region.
+                  <strong className="text-[#EAF0F8]">Aggregated context:</strong>{" "}
+                  Review salary bands and midpoint averages by role or industry,
+                  with currency and pay period kept separate.
                 </p>
               </div>
               <div className="flex items-start gap-3">
                 <DollarSignIcon size={18} className="mt-0.5 shrink-0 text-[#18D5E5]" />
                 <p className="text-sm text-[#EAF0F8]/75">
                   <strong className="text-[#EAF0F8]">Granular opt-in only:</strong>{" "}
-                  Your offer never enters compensation aggregates unless you
-                  explicitly grant consent—and you can revoke it anytime.
+                  Your offer is excluded unless you explicitly opt in, and you
+                  can revoke consent at any time.
                 </p>
               </div>
             </div>
