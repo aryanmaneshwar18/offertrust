@@ -15,6 +15,13 @@ export function getDbFilePath(): string {
       ? configured
       : path.join(process.cwd(), configured);
   }
+  if (process.env.VERCEL === '1') {
+    const tmpDb = '/tmp/offertrust-db.json';
+    if (!fs.existsSync(tmpDb) && fs.existsSync(DEFAULT_DB_FILE)) {
+      fs.copyFileSync(DEFAULT_DB_FILE, tmpDb);
+    }
+    return tmpDb;
+  }
   return DEFAULT_DB_FILE;
 }
 
