@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.local
+.env*.local
+npm-debug.log*
+data/uploads/*
+!data/offertrust-db.json
+coverage
+playwright-report
+test-results

@@ -1,0 +1,66 @@
+import type { Metadata, Viewport } from "next";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import { Providers } from "./providers";
+import "./globals.css";
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: {
+    default: "OfferTrust | Recruitment Trust Intelligence Network",
+    template: "%s | OfferTrust",
+  },
+  description:
+    "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
+  applicationName: "OfferTrust",
+  keywords: [
+    "offer verification",
+    "recruitment fraud detection",
+    "job scam prevention",
+    "recruiter verification",
+    "employment trust",
+  ],
+  authors: [{ name: "OfferTrust Security" }],
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#080D18",
+  colorScheme: "dark",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="en"
+      className={`${inter.variable} ${jetbrainsMono.variable} h-full dark antialiased`}
+    >
+      <body className="min-h-full bg-[#080D18] font-sans text-[#EAF0F8] selection:bg-[#18D5E5]/30 selection:text-[#EAF0F8]">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-lg focus:border focus:border-[#18D5E5] focus:bg-[#101B2D] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#EAF0F8] focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
+        <Providers>{children}</Providers>
+      </body>
+    </html>
+  );
+}

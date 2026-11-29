@@ -1,0 +1,4199 @@
+{
+  "users": [
+    {
+      "id": "11111111-1111-4111-8111-000000000001",
+      "email": "candidate@demo.com",
+      "passwordHash": "$2b$10$sTybfMGZi5pBJwk82qNIdu.GevHHBIsAAuKnnqP7DvMHWOjiE72uW",
+      "role": "candidate",
+      "emailVerified": true,
+      "isActive": true,
+      "isDemo": true,
+      "createdAt": "2026-10-15T07:32:17.946Z",
+      "updatedAt": "2026-11-28T07:32:17.947Z",
+      "lastLoginAt": "2026-11-29T05:32:17.947Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000002",
+      "email": "hr@demo.com",
+      "passwordHash": "$2b$10$sTybfMGZi5pBJwk82qNIdu.GevHHBIsAAuKnnqP7DvMHWOjiE72uW",
+      "role": "hr",
+      "emailVerified": true,
+      "isActive": true,
+      "isDemo": true,
+      "createdAt": "2026-09-30T07:32:17.947Z",
+      "updatedAt": "2026-11-27T07:32:17.947Z",
+      "lastLoginAt": "2026-11-29T03:32:17.947Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000003",
+      "email": "company@demo.com",
+      "passwordHash": "$2b$10$sTybfMGZi5pBJwk82qNIdu.GevHHBIsAAuKnnqP7DvMHWOjiE72uW",
+      "role": "company",
+      "emailVerified": true,
+      "isActive": true,
+      "isDemo": true,
+      "createdAt": "2026-09-15T07:32:17.947Z",
+      "updatedAt": "2026-11-26T07:32:17.947Z",
+      "lastLoginAt": "2026-11-28T04:32:17.947Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000004",
+      "email": "admin@demo.com",
+      "passwordHash": "$2b$10$sTybfMGZi5pBJwk82qNIdu.GevHHBIsAAuKnnqP7DvMHWOjiE72uW",
+      "role": "admin",
+      "emailVerified": true,
+      "isActive": true,
+      "isDemo": true,
+      "createdAt": "2026-08-01T07:32:17.947Z",
+      "updatedAt": "2026-11-29T09:20:12.331Z",
+      "lastLoginAt": "2026-11-29T09:20:12.315Z"
+    }
+  ],
+  "userProfiles": [
+    {
+      "id": "12111111-1111-4111-8111-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "firstName": "Alex",
+      "lastName": "Rivera",
+      "displayName": "Alex Rivera",
+      "avatarUrl": null,
+      "phone": "+1 (415) 890-3412",
+      "location": "San Francisco, CA",
+      "industry": "Cloud Infrastructure & Software Engineering",
+      "experience": "5-7",
+      "bio": "Senior Full-Stack Engineer evaluating engineering leadership and distributed systems offers.",
+      "isDemo": true,
+      "createdAt": "2026-10-15T07:32:17.947Z",
+      "updatedAt": "2026-11-28T07:32:17.947Z"
+    },
+    {
+      "id": "12111111-1111-4111-8111-000000000002",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "firstName": "Sarah",
+      "lastName": "Chen",
+      "displayName": "Sarah Chen",
+      "avatarUrl": null,
+      "phone": "+1 (650) 412-8890",
+      "location": "Seattle, WA",
+      "industry": "Enterprise Software & Talent Operations",
+      "experience": "8-10",
+      "bio": "Lead Technical Recruiter at NovaTech Solutions managing engineering offer authenticity and recruiter credentials.",
+      "isDemo": true,
+      "createdAt": "2026-09-30T07:32:17.947Z",
+      "updatedAt": "2026-11-27T07:32:17.947Z"
+    },
+    {
+      "id": "12111111-1111-4111-8111-000000000003",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "firstName": "James",
+      "lastName": "Mitchell",
+      "displayName": "James Mitchell",
+      "avatarUrl": null,
+      "phone": "+1 (212) 555-0194",
+      "location": "New York, NY",
+      "industry": "Digital Marketing & Enterprise SaaS",
+      "experience": "10+",
+      "bio": "VP of People & Security Compliance overseeing corporate domain verification and hiring authorization.",
+      "isDemo": true,
+      "createdAt": "2026-09-15T07:32:17.947Z",
+      "updatedAt": "2026-11-26T07:32:17.947Z"
+    },
+    {
+      "id": "12111111-1111-4111-8111-000000000004",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "firstName": "Priya",
+      "lastName": "Sharma",
+      "displayName": "Priya Sharma",
+      "avatarUrl": null,
+      "phone": "+1 (408) 774-2210",
+      "location": "Austin, TX",
+      "industry": "Trust & Safety / Employment Fraud Intelligence",
+      "experience": "10+",
+      "bio": "Trust & Safety Lead at OfferTrust reviewing organization attestations, domain disputes, and fraud escalations.",
+      "isDemo": true,
+      "createdAt": "2026-08-01T07:32:17.947Z",
+      "updatedAt": "2026-11-29T06:32:17.947Z"
+    }
+  ],
+  "sessions": [],
+  "organizations": [
+    {
+      "id": "22222222-2222-4222-8222-000000000001",
+      "name": "NovaTech Solutions",
+      "website": "https://novatech.io",
+      "officialDomains": [
+        "novatech.io",
+        "careers.novatech.io"
+      ],
+      "description": "Cloud-native observability and distributed compute platform serving Fortune 500 engineering teams.",
+      "industry": "Cloud Infrastructure",
+      "size": "501-1000",
+      "contactEmail": "talent-trust@novatech.io",
+      "contactPhone": "+1 (415) 700-4400",
+      "logoUrl": null,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-20T07:32:17.947Z",
+      "verificationMethod": "domain",
+      "verifiedBy": "11111111-1111-4111-8111-000000000004",
+      "registeredBy": "11111111-1111-4111-8111-000000000002",
+      "isDemo": true,
+      "createdAt": "2026-10-02T07:32:17.947Z",
+      "updatedAt": "2026-11-24T07:32:17.947Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-000000000002",
+      "name": "Apex Digital Corp",
+      "website": "https://apexdigital.com",
+      "officialDomains": [
+        "apexdigital.com"
+      ],
+      "description": "Enterprise performance marketing, programmatic media automation, and conversion analytics firm.",
+      "industry": "Digital Marketing & AdTech",
+      "size": "201-500",
+      "contactEmail": "compliance@apexdigital.com",
+      "contactPhone": "+1 (212) 840-2900",
+      "logoUrl": null,
+      "verificationStatus": "pending",
+      "verifiedAt": null,
+      "verificationMethod": "document",
+      "verifiedBy": null,
+      "registeredBy": "11111111-1111-4111-8111-000000000003",
+      "isDemo": true,
+      "createdAt": "2026-11-17T07:32:17.947Z",
+      "updatedAt": "2026-11-28T07:32:17.947Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-000000000003",
+      "name": "Meridian Systems",
+      "website": "https://meridiansys.com",
+      "officialDomains": [
+        "meridiansys.com",
+        "meridian-systems.com"
+      ],
+      "description": "Zero-trust financial infrastructure and real-time fraud telemetry provider for global payment networks.",
+      "industry": "Cybersecurity & FinTech",
+      "size": "1001-5000",
+      "contactEmail": "hr-security@meridiansys.com",
+      "contactPhone": "+1 (617) 390-8100",
+      "logoUrl": null,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-08-31T07:32:17.947Z",
+      "verificationMethod": "domain",
+      "verifiedBy": "11111111-1111-4111-8111-000000000004",
+      "registeredBy": "11111111-1111-4111-8111-000000000003",
+      "isDemo": true,
+      "createdAt": "2026-08-26T07:32:17.947Z",
+      "updatedAt": "2026-11-21T07:32:17.947Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-000000000004",
+      "name": "Prism Analytics",
+      "website": "https://prismanalytics.ai",
+      "officialDomains": [
+        "prismanalytics.ai"
+      ],
+      "description": "Applied predictive analytics and machine learning decisioning workspace for healthcare and retail supply chains.",
+      "industry": "Data Science & AI",
+      "size": "51-200",
+      "contactEmail": "people@prismanalytics.ai",
+      "contactPhone": "+1 (312) 604-1180",
+      "logoUrl": null,
+      "verificationStatus": "incomplete",
+      "verifiedAt": null,
+      "verificationMethod": "domain",
+      "verifiedBy": null,
+      "registeredBy": "11111111-1111-4111-8111-000000000003",
+      "isDemo": true,
+      "createdAt": "2026-11-09T07:32:17.947Z",
+      "updatedAt": "2026-11-23T07:32:17.947Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-000000000005",
+      "name": "Forge Dynamics",
+      "website": "https://forgedynamics.co",
+      "officialDomains": [
+        "forgedynamics.co"
+      ],
+      "description": "Industrial automation and autonomous warehouse robotics firm. Verification revoked following credential misuse audit.",
+      "industry": "Robotics & Automation",
+      "size": "51-200",
+      "contactEmail": "legal@forgedynamics.co",
+      "contactPhone": "+1 (313) 442-9910",
+      "logoUrl": null,
+      "verificationStatus": "revoked",
+      "verifiedAt": "2026-08-11T07:32:17.947Z",
+      "verificationMethod": "manual",
+      "verifiedBy": "11111111-1111-4111-8111-000000000004",
+      "registeredBy": "11111111-1111-4111-8111-000000000003",
+      "isDemo": true,
+      "createdAt": "2026-08-06T07:32:17.947Z",
+      "updatedAt": "2026-11-26T07:32:17.947Z"
+    }
+  ],
+  "organizationVerifications": [
+    {
+      "id": "23222222-2222-4222-8222-000000000001",
+      "organizationId": "22222222-2222-4222-8222-000000000001",
+      "verifierId": "11111111-1111-4111-8111-000000000004",
+      "status": "approved",
+      "method": "domain",
+      "evidence": {
+        "domainTxtVerified": true,
+        "dnsRecord": "offertrust-site-verification=nv_9f83c2a1b47e",
+        "businessRegistrationId": "DE-CORP-6849201",
+        "registrationJurisdiction": "Delaware, USA",
+        "officialWebsiteChecked": true,
+        "notes": "DNS TXT verified on novatech.io and careers.novatech.io with valid DMARC policy."
+      },
+      "notes": "Full domain ownership and corporate registry confirmed.",
+      "decidedAt": "2026-10-20T07:32:17.947Z",
+      "expiresAt": "2027-10-20T07:32:17.947Z",
+      "isDemo": true,
+      "createdAt": "2026-10-17T07:32:17.947Z"
+    },
+    {
+      "id": "23222222-2222-4222-8222-000000000002",
+      "organizationId": "22222222-2222-4222-8222-000000000002",
+      "verifierId": null,
+      "status": "in_review",
+      "method": "document",
+      "evidence": {
+        "domainTxtVerified": false,
+        "businessRegistrationId": "NY-DOS-4491082",
+        "registrationJurisdiction": "New York, USA",
+        "officialWebsiteChecked": true,
+        "submittedDocuments": [
+          "apex-certificate-of-good-standing.pdf"
+        ],
+        "notes": "Corporate registration uploaded; awaiting DNS TXT record propagation."
+      },
+      "notes": "Assigned to Trust & Safety queue for final DNS confirmation.",
+      "decidedAt": null,
+      "expiresAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-19T07:32:17.947Z"
+    },
+    {
+      "id": "23222222-2222-4222-8222-000000000003",
+      "organizationId": "22222222-2222-4222-8222-000000000003",
+      "verifierId": "11111111-1111-4111-8111-000000000004",
+      "status": "approved",
+      "method": "domain",
+      "evidence": {
+        "domainTxtVerified": true,
+        "dnsRecord": "offertrust-site-verification=ms_3b72d910fe41",
+        "businessRegistrationId": "MA-SOC-8821044",
+        "registrationJurisdiction": "Massachusetts, USA",
+        "officialWebsiteChecked": true,
+        "notes": "Multi-domain DKIM/SPF/DMARC enforcement verified."
+      },
+      "notes": "Enterprise security posture and domain attestation verified.",
+      "decidedAt": "2026-08-31T07:32:17.947Z",
+      "expiresAt": "2027-08-31T07:32:17.947Z",
+      "isDemo": true,
+      "createdAt": "2026-08-28T07:32:17.947Z"
+    },
+    {
+      "id": "23222222-2222-4222-8222-000000000004",
+      "organizationId": "22222222-2222-4222-8222-000000000004",
+      "verifierId": null,
+      "status": "pending",
+      "method": "domain",
+      "evidence": {
+        "domainTxtVerified": false,
+        "officialWebsiteChecked": true,
+        "notes": "DNS TXT challenge issued but not yet detected on prismanalytics.ai."
+      },
+      "notes": "Incomplete submission: missing incorporation document and TXT verification.",
+      "decidedAt": null,
+      "expiresAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-11T07:32:17.947Z"
+    },
+    {
+      "id": "23222222-2222-4222-8222-000000000005",
+      "organizationId": "22222222-2222-4222-8222-000000000005",
+      "verifierId": "11111111-1111-4111-8111-000000000004",
+      "status": "rejected",
+      "method": "manual",
+      "evidence": {
+        "domainTxtVerified": false,
+        "businessRegistrationId": "MI-LARA-109384",
+        "registrationJurisdiction": "Michigan, USA",
+        "officialWebsiteChecked": false,
+        "notes": "Multiple confirmed fraud reports tied to compromised recruiter accounts and unverified sub-vendors."
+      },
+      "notes": "Verification revoked pending security remediation and recruiter key rotation.",
+      "decidedAt": "2026-11-26T07:32:17.947Z",
+      "expiresAt": "2026-11-26T07:32:17.947Z",
+      "isDemo": true,
+      "createdAt": "2026-08-09T07:32:17.947Z"
+    }
+  ],
+  "recruiters": [
+    {
+      "id": "33333333-3333-4333-8333-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "organizationId": "22222222-2222-4222-8222-000000000001",
+      "name": "Sarah Chen",
+      "email": "sarah.chen@novatech.io",
+      "phone": "+1 (650) 412-8890",
+      "title": "Lead Technical Recruiter",
+      "isAuthorized": true,
+      "authorizedAt": "2026-10-21T07:32:17.947Z",
+      "authorizedBy": "11111111-1111-4111-8111-000000000004",
+      "isDemo": true,
+      "createdAt": "2026-10-10T07:32:17.947Z",
+      "updatedAt": "2026-11-24T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000002",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000001",
+      "name": "Marcus Vance",
+      "email": "marcus.vance@careers.novatech.io",
+      "phone": "+1 (415) 700-4419",
+      "title": "Staff Engineering Recruiter",
+      "isAuthorized": true,
+      "authorizedAt": "2026-10-25T07:32:17.947Z",
+      "authorizedBy": "11111111-1111-4111-8111-000000000002",
+      "isDemo": true,
+      "createdAt": "2026-10-24T07:32:17.947Z",
+      "updatedAt": "2026-11-19T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000003",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000001",
+      "name": "Elena Rostova",
+      "email": "elena.rostova@novatech.io",
+      "phone": "+1 (415) 700-4432",
+      "title": "University & Early Career Lead",
+      "isAuthorized": true,
+      "authorizedAt": "2026-11-01T07:32:17.947Z",
+      "authorizedBy": "11111111-1111-4111-8111-000000000002",
+      "isDemo": true,
+      "createdAt": "2026-10-30T07:32:17.947Z",
+      "updatedAt": "2026-11-17T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000004",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000003",
+      "name": "David Park",
+      "email": "david.park@meridiansys.com",
+      "phone": "+1 (617) 390-8122",
+      "title": "Principal Security Recruiter",
+      "isAuthorized": true,
+      "authorizedAt": "2026-09-05T07:32:17.947Z",
+      "authorizedBy": "11111111-1111-4111-8111-000000000004",
+      "isDemo": true,
+      "createdAt": "2026-09-02T07:32:17.947Z",
+      "updatedAt": "2026-11-14T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000005",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000003",
+      "name": "Hannah Al-Mansoor",
+      "email": "hannah.almansoor@meridian-systems.com",
+      "phone": "+1 (617) 390-8145",
+      "title": "Director of Talent Acquisition",
+      "isAuthorized": true,
+      "authorizedAt": "2026-09-05T07:32:17.947Z",
+      "authorizedBy": "11111111-1111-4111-8111-000000000004",
+      "isDemo": true,
+      "createdAt": "2026-09-02T07:32:17.947Z",
+      "updatedAt": "2026-11-20T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000006",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000002",
+      "name": "Tyler Brooks",
+      "email": "t.brooks@apexdigital.com",
+      "phone": "+1 (212) 840-2918",
+      "title": "Senior Talent Partner",
+      "isAuthorized": false,
+      "authorizedAt": null,
+      "authorizedBy": null,
+      "isDemo": true,
+      "createdAt": "2026-11-18T07:32:17.947Z",
+      "updatedAt": "2026-11-27T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000007",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000002",
+      "name": "Nadia Kowalski",
+      "email": "nadia.k@apexdigital.com",
+      "phone": "+1 (212) 840-2924",
+      "title": "People Operations Specialist",
+      "isAuthorized": false,
+      "authorizedAt": null,
+      "authorizedBy": null,
+      "isDemo": true,
+      "createdAt": "2026-11-19T07:32:17.947Z",
+      "updatedAt": "2026-11-28T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000008",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000004",
+      "name": "Liam OConnor",
+      "email": "liam@prismanalytics.ai",
+      "phone": "+1 (312) 604-1195",
+      "title": "Head of Talent",
+      "isAuthorized": false,
+      "authorizedAt": null,
+      "authorizedBy": null,
+      "isDemo": true,
+      "createdAt": "2026-11-11T07:32:17.947Z",
+      "updatedAt": "2026-11-23T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000009",
+      "userId": null,
+      "organizationId": "22222222-2222-4222-8222-000000000005",
+      "name": "Victor Sterling",
+      "email": "v.sterling@forgedynamics.co",
+      "phone": "+1 (313) 442-9940",
+      "title": "Contracting Recruiting Lead",
+      "isAuthorized": false,
+      "authorizedAt": null,
+      "authorizedBy": "11111111-1111-4111-8111-000000000004",
+      "isDemo": true,
+      "createdAt": "2026-08-31T07:32:17.947Z",
+      "updatedAt": "2026-11-26T07:32:17.947Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-000000000010",
+      "userId": null,
+      "organizationId": null,
+      "name": "Julian Mercer (Unverified Alias)",
+      "email": "hr.novatech.onboarding@gmail.com",
+      "phone": "+1 (917) 555-0183",
+      "title": "Recruitment Coordinator",
+      "isAuthorized": false,
+      "authorizedAt": null,
+      "authorizedBy": null,
+      "isDemo": true,
+      "createdAt": "2026-11-25T07:32:17.947Z",
+      "updatedAt": "2026-11-28T07:32:17.947Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "44444444-4444-4444-8444-000000000001",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "NovaTech_Senior_Distributed_Systems_Offer_2026.pdf",
+      "fileType": "pdf",
+      "fileSize": 248920,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000001.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "NovaTech Solutions",
+      "recruiterName": "Sarah Chen",
+      "recruiterEmail": "sarah.chen@novatech.io",
+      "jobTitle": "Senior Distributed Systems Engineer",
+      "referenceId": "NVT-2026-88412",
+      "isDemo": true,
+      "createdAt": "2026-11-22T06:32:17.948Z",
+      "updatedAt": "2026-11-22T06:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000002",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "Meridian_Staff_Security_Engineer_Offer.pdf",
+      "fileType": "pdf",
+      "fileSize": 312450,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000002.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "Meridian Systems",
+      "recruiterName": "David Park",
+      "recruiterEmail": "david.park@meridiansys.com",
+      "jobTitle": "Staff Application Security Engineer",
+      "referenceId": "MRD-OFF-2026-419",
+      "isDemo": true,
+      "createdAt": "2026-11-24T05:32:17.948Z",
+      "updatedAt": "2026-11-24T05:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000003",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "NovaTech_Careers_Onboarding_Offer_URGENT.pdf",
+      "fileType": "pdf",
+      "fileSize": 142880,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000003.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "NovaTech Solutions",
+      "recruiterName": "Julian Mercer",
+      "recruiterEmail": "hr.novatech.onboarding@gmail.com",
+      "jobTitle": "Remote Cloud Solutions Architect",
+      "referenceId": "NV-FAST-99201",
+      "isDemo": true,
+      "createdAt": "2026-11-26T04:32:17.948Z",
+      "updatedAt": "2026-11-26T04:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000004",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "Apex_Digital_Growth_Lead_Offer.pdf",
+      "fileType": "pdf",
+      "fileSize": 198310,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000004.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "Apex Digital Corp",
+      "recruiterName": "Tyler Brooks",
+      "recruiterEmail": "t.brooks@apexdigital.com",
+      "jobTitle": "Technical Product Manager - AdTech",
+      "referenceId": "APX-2026-309",
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z",
+      "updatedAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000005",
+      "uploadedBy": "11111111-1111-4111-8111-000000000002",
+      "fileName": "NovaTech_ML_Infrastructure_Offer_Sample.pdf",
+      "fileType": "pdf",
+      "fileSize": 264100,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000005.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "NovaTech Solutions",
+      "recruiterName": "Marcus Vance",
+      "recruiterEmail": "marcus.vance@careers.novatech.io",
+      "jobTitle": "Staff ML Infrastructure Engineer",
+      "referenceId": "NVT-2026-88450",
+      "isDemo": true,
+      "createdAt": "2026-11-23T07:32:17.948Z",
+      "updatedAt": "2026-11-23T07:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000006",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "Meridian_Systems_Lookalike_Domain_Offer.png",
+      "fileType": "png",
+      "fileSize": 486200,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000006.png",
+      "mimeType": "image/png",
+      "status": "analyzed",
+      "companyName": "Meridian Systems",
+      "recruiterName": "Hannah Al-Mansoor",
+      "recruiterEmail": "hannah@meridian-systms-hr.com",
+      "jobTitle": "Senior FinTech Compliance Analyst",
+      "referenceId": "MRD-902-FAKE",
+      "isDemo": true,
+      "createdAt": "2026-11-27T06:32:17.948Z",
+      "updatedAt": "2026-11-27T06:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000007",
+      "uploadedBy": "11111111-1111-4111-8111-000000000003",
+      "fileName": "Prism_Analytics_Data_Scientist_Offer.pdf",
+      "fileType": "pdf",
+      "fileSize": 184550,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000007.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "Prism Analytics",
+      "recruiterName": "Liam OConnor",
+      "recruiterEmail": "liam@prismanalytics.ai",
+      "jobTitle": "Senior Data Scientist",
+      "referenceId": "PRS-2026-118",
+      "isDemo": true,
+      "createdAt": "2026-11-21T05:32:17.948Z",
+      "updatedAt": "2026-11-21T05:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000008",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "Forge_Dynamics_Robotics_Offer_Letter.pdf",
+      "fileType": "pdf",
+      "fileSize": 215900,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000008.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "Forge Dynamics",
+      "recruiterName": "Victor Sterling",
+      "recruiterEmail": "v.sterling@forgedynamics.co",
+      "jobTitle": "Embedded Systems Engineer",
+      "referenceId": "FRG-2026-771",
+      "isDemo": true,
+      "createdAt": "2026-11-27T04:32:17.948Z",
+      "updatedAt": "2026-11-27T04:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000009",
+      "uploadedBy": "11111111-1111-4111-8111-000000000002",
+      "fileName": "NovaTech_Frontend_Staff_Engineer_Offer.pdf",
+      "fileType": "pdf",
+      "fileSize": 238400,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000009.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "NovaTech Solutions",
+      "recruiterName": "Elena Rostova",
+      "recruiterEmail": "elena.rostova@novatech.io",
+      "jobTitle": "Staff Frontend Architect",
+      "referenceId": "NVT-2026-88504",
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z",
+      "updatedAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000010",
+      "uploadedBy": "11111111-1111-4111-8111-000000000001",
+      "fileName": "Unknown_Startup_Crypto_Payroll_Offer.jpg",
+      "fileType": "jpg",
+      "fileSize": 318700,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000010.jpg",
+      "mimeType": "image/jpeg",
+      "status": "analyzed",
+      "companyName": "Apex Digital Global LLC",
+      "recruiterName": "Brian Matthews",
+      "recruiterEmail": "apex.recruitment.desk@proton.me",
+      "jobTitle": "Senior Full-Stack Web3 Developer",
+      "referenceId": "APX-USDT-402",
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z",
+      "updatedAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000011",
+      "uploadedBy": "11111111-1111-4111-8111-000000000003",
+      "fileName": "Apex_Digital_Account_Director_Offer.pdf",
+      "fileType": "pdf",
+      "fileSize": 204120,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000011.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "Apex Digital Corp",
+      "recruiterName": "Nadia Kowalski",
+      "recruiterEmail": "nadia.k@apexdigital.com",
+      "jobTitle": "Enterprise Account Director",
+      "referenceId": "APX-2026-341",
+      "isDemo": true,
+      "createdAt": "2026-11-28T06:32:17.948Z",
+      "updatedAt": "2026-11-28T06:32:17.948Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-000000000012",
+      "uploadedBy": "11111111-1111-4111-8111-000000000002",
+      "fileName": "Meridian_Cloud_Platform_Engineer_Offer.pdf",
+      "fileType": "pdf",
+      "fileSize": 291800,
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000012.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": "Meridian Systems",
+      "recruiterName": "Hannah Al-Mansoor",
+      "recruiterEmail": "hannah.almansoor@meridian-systems.com",
+      "jobTitle": "Senior Cloud Platform Engineer",
+      "referenceId": "MRD-OFF-2026-447",
+      "isDemo": true,
+      "createdAt": "2026-11-28T05:32:17.948Z",
+      "updatedAt": "2026-11-28T05:32:17.948Z"
+    },
+    {
+      "id": "f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "uploadedBy": "11111111-1111-4111-8111-000000000004",
+      "fileName": "Aryan Maneshwar.pdf",
+      "fileType": "pdf",
+      "fileSize": 214883,
+      "storagePath": "data\\uploads\\f19e2b83-5f0a-4b79-809d-868e84a26f63.pdf",
+      "mimeType": "application/pdf",
+      "status": "analyzed",
+      "companyName": null,
+      "recruiterName": null,
+      "recruiterEmail": null,
+      "jobTitle": null,
+      "referenceId": null,
+      "isDemo": false,
+      "createdAt": "2026-11-29T09:22:16.379Z",
+      "updatedAt": "2026-11-29T09:22:25.791Z"
+    }
+  ],
+  "documentFingerprints": [
+    {
+      "id": "45444444-4444-4444-8444-000000000001",
+      "documentId": "44444444-4444-4444-8444-000000000001",
+      "sha256Hash": "cf56b1ce182997be07595a9b2de53d49e2503399fb7f9841701e614713c0bcbf",
+      "normalizedTextHash": "b1a898b2f94c834380aa599beb034f993a775e57844a54bd776d95aa3faefbaa",
+      "contentLength": 284,
+      "extractedText": "NovaTech Solutions Inc. | Official Employment Offer | Candidate: Alex Rivera | Position: Senior Distributed Systems Engineer | Base Compensation: $190,000/yr | Sign-on Bonus: $25,000 | Equity: 12,000 RSUs | Reference ID: NVT-2026-88412 | Signatory: Sarah Chen, sarah.chen@novatech.io.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "NovaTech Solutions People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-22",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": true,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-22T06:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000002",
+      "documentId": "44444444-4444-4444-8444-000000000002",
+      "sha256Hash": "863ef6384e302193e52e63f9287825da58be4d72d6aa32d01d426593f271fffd",
+      "normalizedTextHash": "96c3f03a33e6f18d9a6e7a9c9742e1777f6e31973de93b5a10d685fb558fb99a",
+      "contentLength": 234,
+      "extractedText": "Meridian Systems Corp. | Employment Agreement & Offer | Candidate: Alex Rivera | Title: Staff Application Security Engineer | Base Salary: $210,000 USD | Bonus Target: 15% | Ref: MRD-OFF-2026-419 | Contact: david.park@meridiansys.com.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Meridian Systems People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-24",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": true,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-24T05:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000003",
+      "documentId": "44444444-4444-4444-8444-000000000003",
+      "sha256Hash": "331b4dfa5a1cda6dd9c4f61771b3a921157d744619bb68df0fe061967675bc26",
+      "normalizedTextHash": "bd6c36c46cb76052cea5fc7d76eee6e6017188b67f14242dc1cc419fc4d08f9d",
+      "contentLength": 275,
+      "extractedText": "NOVATECH SOLUTIONS IMMEDIATE OFFER | Congratulations Alex Rivera! Starting Salary: $240,000 + $45,000 Sign-On. Mandatory step: Wire $1,450 vendor deposit for MacBook Pro & VPN token provisioning within 24 hours to secure start date. Reply to hr.novatech.onboarding@gmail.com.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Unknown PDF Editor",
+        "creator": "Canva / Free PDF Merger",
+        "producer": "iLovePDF Web",
+        "creationDate": "2026-11-26",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": false,
+        "suspiciousSoftware": [
+          "iLovePDF Web"
+        ]
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-26T04:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000004",
+      "documentId": "44444444-4444-4444-8444-000000000004",
+      "sha256Hash": "d521d558d33059063c42c8477ca0f5017dfeb6f457dcf00125b7a7755f3c81b6",
+      "normalizedTextHash": "c93b7cbe73ef9532fd202ea9aabe2201e95857bb00044a964535c0a1ccbe8fe0",
+      "contentLength": 200,
+      "extractedText": "Apex Digital Corp | Employment Offer | Candidate: Alex Rivera | Role: Technical Product Manager - AdTech | Base: $160,000 | Signing Bonus: $15,000 | Recruiter: Tyler Brooks (t.brooks@apexdigital.com).",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Apex Digital Corp People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-25",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": false,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000005",
+      "documentId": "44444444-4444-4444-8444-000000000005",
+      "sha256Hash": "171840ed71ad1d887a1a1c62cdf7037ac4b2e99f5b8d09d3d863b0765b610e66",
+      "normalizedTextHash": "fd91850e789297034a7caf457363268377b5bb39aab57a5f29b79310d8c9be19",
+      "contentLength": 175,
+      "extractedText": "NovaTech Solutions Inc. | Offer Letter | Candidate: Jordan Vance | Position: Staff ML Infrastructure Engineer | Base Salary: $220,000 | Sign-on: $35,000 | Ref: NVT-2026-88450.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "NovaTech Solutions People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-23",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": true,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-23T07:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000006",
+      "documentId": "44444444-4444-4444-8444-000000000006",
+      "sha256Hash": "1fdc9c28323cdda7549f01312d9f1c7a5fb17c41a7d54d080afbacb10657a7a9",
+      "normalizedTextHash": "46cb46f2344589b913739950f1910f53de4612a045135fb1bad53cbbdfb81ea8",
+      "contentLength": 244,
+      "extractedText": "Meridian Systems Offer Letter (Screenshot) | Candidate: Taylor Brooks | Role: Senior FinTech Compliance Analyst | Salary: $175,000 | Reply to hannah@meridian-systms-hr.com with passport scan and bank routing number for direct deposit pre-check.",
+      "metadata": {
+        "imageDimensions": {
+          "width": 1240,
+          "height": 1754
+        },
+        "suspiciousSoftware": [
+          "Screenshot / Raster Export"
+        ]
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-27T06:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000007",
+      "documentId": "44444444-4444-4444-8444-000000000007",
+      "sha256Hash": "b2a8ad876afe194be8aab0a2e298b764694b9073a7deb14bda428f6964590128",
+      "normalizedTextHash": "4ad4080510c0c7f69de027c098ca365a4a1525855897592c8265b6c5891d4056",
+      "contentLength": 185,
+      "extractedText": "Prism Analytics AI | Offer of Employment | Candidate: Morgan Patel | Role: Senior Data Scientist | Base: $168,000 | Ref: PRS-2026-118 | Recruiter: Liam OConnor (liam@prismanalytics.ai).",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Prism Analytics People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-21",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": false,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-21T05:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000008",
+      "documentId": "44444444-4444-4444-8444-000000000008",
+      "sha256Hash": "01782b3637f6ff43e21273752db0dbffe9639651181cff45a7fa39bec687866f",
+      "normalizedTextHash": "249b3054e33b6c844fee161916071b0b63f29b9636785dda935eb2ca78d9d360",
+      "contentLength": 235,
+      "extractedText": "Forge Dynamics | Offer Letter | Candidate: Alex Rivera | Title: Embedded Systems Engineer | Salary: $158,000 | Contact: Victor Sterling (v.sterling@forgedynamics.co) | Note: Training certification fee $350 reimbursed on first paycheck.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Forge Dynamics People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-26",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": false,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-27T04:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000009",
+      "documentId": "44444444-4444-4444-8444-000000000009",
+      "sha256Hash": "c1679088e1688778ba15c7963b38be988b7763dde787d614400594e809c15d04",
+      "normalizedTextHash": "4b9f274d6f4b5e060e2281b8563857e11968f7d59207b8d07805d9a3eecd1a1c",
+      "contentLength": 153,
+      "extractedText": "NovaTech Solutions Inc. | Official Offer | Candidate: Casey Lin | Role: Staff Frontend Architect | Base: $195,000 | Bonus: $20,000 | Ref: NVT-2026-88504.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "NovaTech Solutions People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-24",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": true,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000010",
+      "documentId": "44444444-4444-4444-8444-000000000010",
+      "sha256Hash": "55f8d674143bec1fcaa90ccabba07dafeae82ac9677097b3407569a4987beb76",
+      "normalizedTextHash": "0196981498773488437f87734f8f3e39ddccecfec2965e9b4e6aabde23269ba7",
+      "contentLength": 209,
+      "extractedText": "Apex Digital Global LLC | Urgent Offer | $260,000/yr paid biweekly | Must download custom onboarding client and fund test wallet with 0.15 ETH for payroll verification. Contact apex.recruitment.desk@proton.me.",
+      "metadata": {
+        "imageDimensions": {
+          "width": 1240,
+          "height": 1754
+        },
+        "suspiciousSoftware": [
+          "Screenshot / Raster Export"
+        ]
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000011",
+      "documentId": "44444444-4444-4444-8444-000000000011",
+      "sha256Hash": "1d3c69703c6eb7af6dc2380d7f073e87276d9718fe7cfc663cc3fabc89f4c8fe",
+      "normalizedTextHash": "aa83968a6bd02b98be92633718bc7c63dc5fe6751cf2c8645432e8bcedfbd207",
+      "contentLength": 143,
+      "extractedText": "Apex Digital Corp | Employment Offer | Candidate: Riley Foster | Title: Enterprise Account Director | Base: $145,000 + OTE | Ref: APX-2026-341.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Apex Digital Corp People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-27",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": false,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-28T06:32:17.948Z"
+    },
+    {
+      "id": "45444444-4444-4444-8444-000000000012",
+      "documentId": "44444444-4444-4444-8444-000000000012",
+      "sha256Hash": "7a897cd26f63f519b0413ab9fcc6dbf6dcb1095eafbc92799fe55e291efd15d2",
+      "normalizedTextHash": "9bcc54066a4e230547869ba635aa16c1a3f3d80d68b8953079df7833d21659a7",
+      "contentLength": 164,
+      "extractedText": "Meridian Systems Corp. | Offer Letter | Candidate: Devon Morales | Role: Senior Cloud Platform Engineer | Base: $192,000 | Sign-on: $22,000 | Ref: MRD-OFF-2026-447.",
+      "metadata": {
+        "pageCount": 3,
+        "author": "Meridian Systems People Ops",
+        "creator": "DocuSign Enterprise",
+        "producer": "Adobe PDF Library 17.0",
+        "creationDate": "2026-11-28",
+        "pdfVersion": "1.7",
+        "hasDigitalSignature": true,
+        "suspiciousSoftware": []
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-28T05:32:17.948Z"
+    },
+    {
+      "id": "fp_4cdb6224-fb66-42c9-b575-3fc295a17dc4",
+      "documentId": "f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "sha256Hash": "96bf58dd2a06d6efd07fb661a2ab9aa08f0ed68a0df6f4b9f91e17f6d134267a",
+      "normalizedTextHash": "918546e66a8deb913fe739dc338df11b3dbca88769ac705448ba79e133aa9beb",
+      "contentLength": 1290,
+      "extractedText": "Date: 13th September 2026\nName: Aryan Maneshwar\nWelcome to CodeAlpha.\nCongratulations! We are happy to offer you the position of Python Programming\nIntern at CodeAlpha. This letter confirms your selection for our Virtual Python\nProgramming Internship, starting from 20th September 2026 to 20th October 2026.\nThe internship will be conducted completely online and will give you an opportunity to\nwork on practical assignments and projects related to Python Programming. You will be\nable to apply what you already know, improve your technical skills and gain hands-on\nexperience.\nThroughout the internship, you are expected to participate actively, complete the\nassigned tasks on time and follow the guidelines shared by CodeAlpha. We also expect\nyou to maintain professional conduct and communicate responsibly during the\ninternship.\nA performance-based stipend may be provided depending on your performance,\nparticipation, contribution and completion of assigned work, as per the applicable terms\nof the internship program.\nWe are pleased to have you join us and look forward to your participation. We hope this\ninternship will be a valuable and enjoyable experience for you.\nWe wish you all the best for your internship with CodeAlpha.\nBest regards,\nStudent ID: CA/DF1/295228\n\n-- 1 of 1 --",
+      "metadata": {
+        "pageCount": 1,
+        "creator": "Google",
+        "pdfVersion": "1.4"
+      },
+      "isDemo": false,
+      "createdAt": "2026-11-29T09:22:16.379Z"
+    }
+  ],
+  "documentAnalysis": [
+    {
+      "id": "46444444-4444-4444-8444-000000000001",
+      "documentId": "44444444-4444-4444-8444-000000000001",
+      "extractedCompanyName": "NovaTech Solutions",
+      "extractedCandidateName": "Alex Rivera",
+      "extractedJobTitle": "Senior Distributed Systems Engineer",
+      "extractedDepartment": "Core Observability Platform",
+      "extractedRecruiterName": "Sarah Chen",
+      "extractedRecruiterEmail": "sarah.chen@novatech.io",
+      "extractedPhone": "+1 (650) 412-8890",
+      "extractedCompensation": {
+        "baseSalary": 190000,
+        "salaryMin": 185000,
+        "salaryMax": 195000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 25000,
+        "equityGrant": "12,000 RSUs over 4 years (1-year cliff)"
+      },
+      "extractedJoiningDate": "2026-12-14",
+      "extractedOfferDate": "2026-11-22",
+      "extractedReferenceId": "NVT-2026-88412",
+      "overallRiskScore": 0.06,
+      "riskLevel": "low",
+      "findings": [
+        {
+          "id": "f-1-1",
+          "category": "domain",
+          "severity": "info",
+          "title": "Official Corporate Domain Confirmed",
+          "description": "Sender domain novatech.io matches verified DNS TXT record for NovaTech Solutions.",
+          "evidence": "novatech.io -> NovaTech Solutions (Verified)"
+        },
+        {
+          "id": "f-1-2",
+          "category": "recruiter",
+          "severity": "info",
+          "title": "Authorized Recruiter Match",
+          "description": "Sarah Chen (sarah.chen@novatech.io) is listed as an active authorized recruiter."
+        },
+        {
+          "id": "f-1-3",
+          "category": "compliance",
+          "severity": "info",
+          "title": "No Prohibited Payment or Deposit Clauses",
+          "description": "Document contains standard at-will employment and background check clauses with zero fee requests."
+        }
+      ],
+      "consistencyScore": 0.98,
+      "completenessScore": 0.96,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "novatech.io",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": true,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000001",
+        "matchedOrganizationName": "NovaTech Solutions",
+        "lookalikeScore": 0,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "sarah.chen@novatech.io",
+        "localPart": "sarah.chen",
+        "domain": "novatech.io",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": true,
+        "recruiterId": "33333333-3333-4333-8333-000000000001",
+        "roleBasedPrefix": false,
+        "riskFlags": []
+      },
+      "aiAnalysis": {
+        "summary": "Offer letter matches verified organization NovaTech Solutions and authorized Lead Technical Recruiter Sarah Chen on official domain novatech.io.",
+        "authenticityAssessment": "likely_authentic",
+        "redFlags": [],
+        "positiveSignals": [
+          "Official Corporate Domain Confirmed",
+          "Authorized Recruiter Match",
+          "No Prohibited Payment or Deposit Clauses"
+        ],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-22T06:32:17.948Z",
+      "updatedAt": "2026-11-22T06:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000002",
+      "documentId": "44444444-4444-4444-8444-000000000002",
+      "extractedCompanyName": "Meridian Systems",
+      "extractedCandidateName": "Alex Rivera",
+      "extractedJobTitle": "Staff Application Security Engineer",
+      "extractedDepartment": "Trust Engineering",
+      "extractedRecruiterName": "David Park",
+      "extractedRecruiterEmail": "david.park@meridiansys.com",
+      "extractedPhone": "+1 (617) 390-8122",
+      "extractedCompensation": {
+        "baseSalary": 210000,
+        "salaryMin": 205000,
+        "salaryMax": 215000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 30000,
+        "equityGrant": "18,500 RSUs over 4 years"
+      },
+      "extractedJoiningDate": "2027-01-05",
+      "extractedOfferDate": "2026-11-24",
+      "extractedReferenceId": "MRD-OFF-2026-419",
+      "overallRiskScore": 0.08,
+      "riskLevel": "low",
+      "findings": [
+        {
+          "id": "f-2-1",
+          "category": "domain",
+          "severity": "info",
+          "title": "DKIM & Official Domain Verified",
+          "description": "Domain meridiansys.com is verified with strict DMARC enforcement."
+        },
+        {
+          "id": "f-2-2",
+          "category": "metadata",
+          "severity": "info",
+          "title": "Clean PDF Producer Metadata",
+          "description": "Generated via Meridian HR DocuSign Enterprise pipeline with intact digital seal."
+        }
+      ],
+      "consistencyScore": 0.97,
+      "completenessScore": 0.98,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "meridiansys.com",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": true,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000003",
+        "matchedOrganizationName": "Meridian Systems",
+        "lookalikeScore": 0,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "david.park@meridiansys.com",
+        "localPart": "david.park",
+        "domain": "meridiansys.com",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": true,
+        "recruiterId": "33333333-3333-4333-8333-000000000004",
+        "roleBasedPrefix": false,
+        "riskFlags": []
+      },
+      "aiAnalysis": {
+        "summary": "Verified authentic offer template from Meridian Systems issued by authorized Principal Security Recruiter David Park.",
+        "authenticityAssessment": "likely_authentic",
+        "redFlags": [],
+        "positiveSignals": [
+          "DKIM & Official Domain Verified",
+          "Clean PDF Producer Metadata"
+        ],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-24T05:32:17.948Z",
+      "updatedAt": "2026-11-24T05:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000003",
+      "documentId": "44444444-4444-4444-8444-000000000003",
+      "extractedCompanyName": "NovaTech Solutions",
+      "extractedCandidateName": "Alex Rivera",
+      "extractedJobTitle": "Remote Cloud Solutions Architect",
+      "extractedDepartment": "Global Remote Operations",
+      "extractedRecruiterName": "Julian Mercer",
+      "extractedRecruiterEmail": "hr.novatech.onboarding@gmail.com",
+      "extractedPhone": "+1 (917) 555-0183",
+      "extractedCompensation": {
+        "baseSalary": 240000,
+        "salaryMin": 240000,
+        "salaryMax": 240000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 45000
+      },
+      "extractedJoiningDate": "2026-12-02",
+      "extractedOfferDate": "2026-11-26",
+      "extractedReferenceId": "NV-FAST-99201",
+      "overallRiskScore": 0.92,
+      "riskLevel": "critical",
+      "findings": [
+        {
+          "id": "f-3-1",
+          "category": "email",
+          "severity": "critical",
+          "title": "Free Webmail Provider Used for Corporate Offer",
+          "description": "NovaTech Solutions only communicates via @novatech.io and @careers.novatech.io, never @gmail.com.",
+          "evidence": "hr.novatech.onboarding@gmail.com",
+          "recommendation": "Do not reply or send personal identity documents."
+        },
+        {
+          "id": "f-3-2",
+          "category": "compliance",
+          "severity": "critical",
+          "title": "Advance Equipment Fee / Deposit Demand Detected",
+          "description": "Document instructs candidate to transfer $1,450 for laptop and VPN provisioning.",
+          "evidence": "Wire $1,450 vendor deposit for MacBook Pro & VPN token provisioning within 24 hours"
+        },
+        {
+          "id": "f-3-3",
+          "category": "duplicate",
+          "severity": "high",
+          "title": "Matches 3 Previously Flagged Scam Templates",
+          "description": "Normalized text structure matches known fake offer templates reported in the last 14 days."
+        }
+      ],
+      "consistencyScore": 0.24,
+      "completenessScore": 0.58,
+      "duplicateCount": 3,
+      "similarDocuments": [
+        {
+          "documentId": "44444444-4444-4444-8444-000000000010",
+          "fileName": "Unknown_Startup_Crypto_Payroll_Offer.jpg",
+          "similarityScore": 0.84,
+          "matchType": "template_structure",
+          "matchedAt": "2026-11-26T04:32:17.948Z"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "gmail.com",
+        "isCorporateDomain": false,
+        "isFreeEmailProvider": true,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000001",
+        "matchedOrganizationName": "NovaTech Solutions",
+        "lookalikeScore": 0.88,
+        "lookalikeTarget": "novatech.io",
+        "hasValidMx": true,
+        "hasValidSpf": false,
+        "domainAgeDays": 9,
+        "riskFlags": [
+          "Unverified sender domain",
+          "High similarity to known corporate brand"
+        ]
+      },
+      "emailAnalysis": {
+        "email": "hr.novatech.onboarding@gmail.com",
+        "localPart": "hr.novatech.onboarding",
+        "domain": "gmail.com",
+        "isFreeProvider": true,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "roleBasedPrefix": true,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "CRITICAL RISK: Free Gmail sender impersonating NovaTech Solutions, requesting $1,450 refundable home-office equipment deposit via wire/Zelle, and matching 3 known scam templates.",
+        "authenticityAssessment": "likely_fraudulent",
+        "redFlags": [
+          "Free Webmail Provider Used for Corporate Offer",
+          "Advance Equipment Fee / Deposit Demand Detected",
+          "Matches 3 Previously Flagged Scam Templates"
+        ],
+        "positiveSignals": [],
+        "toneAnalysis": "High urgency with coercive 24-hour payment deadline.",
+        "unusualClauses": [
+          "Upfront equipment/training deposit clause"
+        ]
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-26T04:32:17.948Z",
+      "updatedAt": "2026-11-26T04:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000004",
+      "documentId": "44444444-4444-4444-8444-000000000004",
+      "extractedCompanyName": "Apex Digital Corp",
+      "extractedCandidateName": "Alex Rivera",
+      "extractedJobTitle": "Technical Product Manager - AdTech",
+      "extractedDepartment": "Growth Platforms",
+      "extractedRecruiterName": "Tyler Brooks",
+      "extractedRecruiterEmail": "t.brooks@apexdigital.com",
+      "extractedPhone": "+1 (212) 840-2918",
+      "extractedCompensation": {
+        "baseSalary": 160000,
+        "salaryMin": 155000,
+        "salaryMax": 165000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 15000
+      },
+      "extractedJoiningDate": "2027-01-12",
+      "extractedOfferDate": "2026-11-25",
+      "extractedReferenceId": "APX-2026-309",
+      "overallRiskScore": 0.41,
+      "riskLevel": "medium",
+      "findings": [
+        {
+          "id": "f-4-1",
+          "category": "domain",
+          "severity": "medium",
+          "title": "Organization Verification Pending",
+          "description": "Apex Digital Corp has submitted corporate registration, but DNS TXT verification is not yet finalized."
+        },
+        {
+          "id": "f-4-2",
+          "category": "recruiter",
+          "severity": "low",
+          "title": "Recruiter Authorization Pending Org Approval",
+          "description": "Tyler Brooks matches @apexdigital.com, awaiting organization approval."
+        }
+      ],
+      "consistencyScore": 0.78,
+      "completenessScore": 0.85,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "apexdigital.com",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000002",
+        "matchedOrganizationName": "Apex Digital Corp",
+        "lookalikeScore": 0.05,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "t.brooks@apexdigital.com",
+        "localPart": "t.brooks",
+        "domain": "apexdigital.com",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "recruiterId": "33333333-3333-4333-8333-000000000006",
+        "roleBasedPrefix": false,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "Offer uses corporate domain apexdigital.com and standard employment terms, but Apex Digital Corp organization verification is still pending DNS TXT confirmation.",
+        "authenticityAssessment": "inconclusive",
+        "redFlags": [],
+        "positiveSignals": [],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.78,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z",
+      "updatedAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000005",
+      "documentId": "44444444-4444-4444-8444-000000000005",
+      "extractedCompanyName": "NovaTech Solutions",
+      "extractedCandidateName": "Jordan Vance",
+      "extractedJobTitle": "Staff ML Infrastructure Engineer",
+      "extractedDepartment": "AI Compute",
+      "extractedRecruiterName": "Marcus Vance",
+      "extractedRecruiterEmail": "marcus.vance@careers.novatech.io",
+      "extractedPhone": "+1 (415) 700-4419",
+      "extractedCompensation": {
+        "baseSalary": 220000,
+        "salaryMin": 215000,
+        "salaryMax": 225000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 35000,
+        "equityGrant": "16,000 RSUs over 4 years"
+      },
+      "extractedJoiningDate": "2027-01-18",
+      "extractedOfferDate": "2026-11-23",
+      "extractedReferenceId": "NVT-2026-88450",
+      "overallRiskScore": 0.05,
+      "riskLevel": "low",
+      "findings": [
+        {
+          "id": "f-5-1",
+          "category": "domain",
+          "severity": "info",
+          "title": "Verified Subdomain Match",
+          "description": "careers.novatech.io is an officially registered domain of NovaTech Solutions."
+        }
+      ],
+      "consistencyScore": 0.99,
+      "completenessScore": 0.98,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "careers.novatech.io",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": true,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000001",
+        "matchedOrganizationName": "NovaTech Solutions",
+        "lookalikeScore": 0,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "marcus.vance@careers.novatech.io",
+        "localPart": "marcus.vance",
+        "domain": "careers.novatech.io",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": true,
+        "recruiterId": "33333333-3333-4333-8333-000000000002",
+        "roleBasedPrefix": false,
+        "riskFlags": []
+      },
+      "aiAnalysis": {
+        "summary": "Authentic NovaTech Solutions offer issued on verified subdomain careers.novatech.io by authorized recruiter Marcus Vance.",
+        "authenticityAssessment": "likely_authentic",
+        "redFlags": [],
+        "positiveSignals": [
+          "Verified Subdomain Match"
+        ],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-23T07:32:17.948Z",
+      "updatedAt": "2026-11-23T07:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000006",
+      "documentId": "44444444-4444-4444-8444-000000000006",
+      "extractedCompanyName": "Meridian Systems",
+      "extractedCandidateName": "Taylor Brooks",
+      "extractedJobTitle": "Senior FinTech Compliance Analyst",
+      "extractedDepartment": "Risk Advisory",
+      "extractedRecruiterName": "Hannah Al-Mansoor",
+      "extractedRecruiterEmail": "hannah@meridian-systms-hr.com",
+      "extractedPhone": "+1 (786) 555-0144",
+      "extractedCompensation": {
+        "baseSalary": 175000,
+        "salaryMin": 175000,
+        "salaryMax": 175000,
+        "currency": "USD",
+        "frequency": "annual"
+      },
+      "extractedJoiningDate": "2026-12-08",
+      "extractedOfferDate": "2026-11-27",
+      "extractedReferenceId": "MRD-902-FAKE",
+      "overallRiskScore": 0.89,
+      "riskLevel": "critical",
+      "findings": [
+        {
+          "id": "f-6-1",
+          "category": "domain",
+          "severity": "critical",
+          "title": "Typosquatted Lookalike Domain Detected",
+          "description": "Domain meridian-systms-hr.com closely mimics official domain meridian-systems.com (registered 9 days ago).",
+          "evidence": "meridian-systms-hr.com vs meridian-systems.com"
+        },
+        {
+          "id": "f-6-2",
+          "category": "content",
+          "severity": "high",
+          "title": "Premature Sensitive PII Request",
+          "description": "Requests passport scan and bank routing number via email prior to secure HR portal onboarding."
+        },
+        {
+          "id": "f-6-3",
+          "category": "metadata",
+          "severity": "medium",
+          "title": "Screenshot Image Without Verifiable PDF Signature",
+          "description": "Uploaded PNG shows pixel compression artifacts around company letterhead."
+        }
+      ],
+      "consistencyScore": 0.31,
+      "completenessScore": 0.62,
+      "duplicateCount": 2,
+      "similarDocuments": [
+        {
+          "documentId": "44444444-4444-4444-8444-000000000003",
+          "fileName": "NovaTech_Careers_Onboarding_Offer_URGENT.pdf",
+          "similarityScore": 0.84,
+          "matchType": "template_structure",
+          "matchedAt": "2026-11-27T06:32:17.948Z"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "meridian-systms-hr.com",
+        "isCorporateDomain": false,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000003",
+        "matchedOrganizationName": "Meridian Systems",
+        "lookalikeScore": 0.93,
+        "lookalikeTarget": "meridian-systems.com",
+        "hasValidMx": true,
+        "hasValidSpf": false,
+        "domainAgeDays": 9,
+        "riskFlags": [
+          "Unverified sender domain",
+          "High similarity to known corporate brand"
+        ]
+      },
+      "emailAnalysis": {
+        "email": "hannah@meridian-systms-hr.com",
+        "localPart": "hannah",
+        "domain": "meridian-systms-hr.com",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "roleBasedPrefix": false,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "CRITICAL RISK: Typosquatted lookalike domain \"meridian-systms-hr.com\" impersonating verified company Meridian Systems and recruiter Hannah Al-Mansoor.",
+        "authenticityAssessment": "likely_fraudulent",
+        "redFlags": [
+          "Typosquatted Lookalike Domain Detected",
+          "Premature Sensitive PII Request"
+        ],
+        "positiveSignals": [],
+        "toneAnalysis": "High urgency with coercive 24-hour payment deadline.",
+        "unusualClauses": [
+          "Upfront equipment/training deposit clause"
+        ]
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-27T06:32:17.948Z",
+      "updatedAt": "2026-11-27T06:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000007",
+      "documentId": "44444444-4444-4444-8444-000000000007",
+      "extractedCompanyName": "Prism Analytics",
+      "extractedCandidateName": "Morgan Patel",
+      "extractedJobTitle": "Senior Data Scientist",
+      "extractedDepartment": "Predictive Modeling",
+      "extractedRecruiterName": "Liam OConnor",
+      "extractedRecruiterEmail": "liam@prismanalytics.ai",
+      "extractedPhone": "+1 (312) 604-1195",
+      "extractedCompensation": {
+        "baseSalary": 167000,
+        "salaryMin": 162000,
+        "salaryMax": 172000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 10000
+      },
+      "extractedJoiningDate": "2027-01-19",
+      "extractedOfferDate": "2026-11-21",
+      "extractedReferenceId": "PRS-2026-118",
+      "overallRiskScore": 0.48,
+      "riskLevel": "medium",
+      "findings": [
+        {
+          "id": "f-7-1",
+          "category": "domain",
+          "severity": "medium",
+          "title": "Incomplete Organization Verification",
+          "description": "Prism Analytics has not yet completed DNS TXT challenge or submitted corporate registration docs."
+        },
+        {
+          "id": "f-7-2",
+          "category": "content",
+          "severity": "info",
+          "title": "Standard Offer Compensation & Terms",
+          "description": "Compensation aligns with market benchmarks for Chicago/Remote Data Science roles."
+        }
+      ],
+      "consistencyScore": 0.72,
+      "completenessScore": 0.79,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "prismanalytics.ai",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000004",
+        "matchedOrganizationName": "Prism Analytics",
+        "lookalikeScore": 0.04,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "liam@prismanalytics.ai",
+        "localPart": "liam",
+        "domain": "prismanalytics.ai",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "recruiterId": "33333333-3333-4333-8333-000000000008",
+        "roleBasedPrefix": false,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "Prism Analytics has an incomplete organization verification profile. No overt scam indicators found, but domain ownership is unconfirmed.",
+        "authenticityAssessment": "inconclusive",
+        "redFlags": [],
+        "positiveSignals": [
+          "Standard Offer Compensation & Terms"
+        ],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.78,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-21T05:32:17.948Z",
+      "updatedAt": "2026-11-21T05:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000008",
+      "documentId": "44444444-4444-4444-8444-000000000008",
+      "extractedCompanyName": "Forge Dynamics",
+      "extractedCandidateName": "Alex Rivera",
+      "extractedJobTitle": "Embedded Systems Engineer",
+      "extractedDepartment": "Warehouse Robotics",
+      "extractedRecruiterName": "Victor Sterling",
+      "extractedRecruiterEmail": "v.sterling@forgedynamics.co",
+      "extractedPhone": "+1 (313) 442-9940",
+      "extractedCompensation": {
+        "baseSalary": 157500,
+        "salaryMin": 150000,
+        "salaryMax": 165000,
+        "currency": "USD",
+        "frequency": "annual"
+      },
+      "extractedJoiningDate": "2026-12-20",
+      "extractedOfferDate": "2026-11-26",
+      "extractedReferenceId": "FRG-2026-771",
+      "overallRiskScore": 0.79,
+      "riskLevel": "high",
+      "findings": [
+        {
+          "id": "f-8-1",
+          "category": "domain",
+          "severity": "critical",
+          "title": "Organization Verification Revoked",
+          "description": "Forge Dynamics verification was revoked by OfferTrust Trust & Safety 3 days ago."
+        },
+        {
+          "id": "f-8-2",
+          "category": "compliance",
+          "severity": "high",
+          "title": "Reimbursable Training Fee Clause",
+          "description": "Offer mentions a $350 upfront training certification fee to be reimbursed later."
+        }
+      ],
+      "consistencyScore": 0.54,
+      "completenessScore": 0.74,
+      "duplicateCount": 1,
+      "similarDocuments": [
+        {
+          "documentId": "44444444-4444-4444-8444-000000000003",
+          "fileName": "NovaTech_Careers_Onboarding_Offer_URGENT.pdf",
+          "similarityScore": 0.84,
+          "matchType": "template_structure",
+          "matchedAt": "2026-11-27T04:32:17.948Z"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "forgedynamics.co",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000005",
+        "matchedOrganizationName": "Forge Dynamics",
+        "lookalikeScore": 0.12,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "v.sterling@forgedynamics.co",
+        "localPart": "v.sterling",
+        "domain": "forgedynamics.co",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "recruiterId": "33333333-3333-4333-8333-000000000009",
+        "roleBasedPrefix": false,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "HIGH RISK: Issuing organization Forge Dynamics currently has REVOKED verification status due to active fraud investigation and recruiter authorization suspension.",
+        "authenticityAssessment": "likely_fraudulent",
+        "redFlags": [
+          "Organization Verification Revoked",
+          "Reimbursable Training Fee Clause"
+        ],
+        "positiveSignals": [],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": [
+          "Upfront equipment/training deposit clause"
+        ]
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.78,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-27T04:32:17.948Z",
+      "updatedAt": "2026-11-27T04:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000009",
+      "documentId": "44444444-4444-4444-8444-000000000009",
+      "extractedCompanyName": "NovaTech Solutions",
+      "extractedCandidateName": "Casey Lin",
+      "extractedJobTitle": "Staff Frontend Architect",
+      "extractedDepartment": "Developer Experience",
+      "extractedRecruiterName": "Elena Rostova",
+      "extractedRecruiterEmail": "elena.rostova@novatech.io",
+      "extractedPhone": "+1 (415) 700-4432",
+      "extractedCompensation": {
+        "baseSalary": 195000,
+        "salaryMin": 190000,
+        "salaryMax": 200000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 20000,
+        "equityGrant": "11,000 RSUs over 4 years"
+      },
+      "extractedJoiningDate": "2027-01-11",
+      "extractedOfferDate": "2026-11-24",
+      "extractedReferenceId": "NVT-2026-88504",
+      "overallRiskScore": 0.07,
+      "riskLevel": "low",
+      "findings": [
+        {
+          "id": "f-9-1",
+          "category": "recruiter",
+          "severity": "info",
+          "title": "Authorized Recruiter Confirmed",
+          "description": "Elena Rostova is verified under NovaTech Solutions."
+        }
+      ],
+      "consistencyScore": 0.96,
+      "completenessScore": 0.97,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "novatech.io",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": true,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000001",
+        "matchedOrganizationName": "NovaTech Solutions",
+        "lookalikeScore": 0,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "elena.rostova@novatech.io",
+        "localPart": "elena.rostova",
+        "domain": "novatech.io",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": true,
+        "recruiterId": "33333333-3333-4333-8333-000000000003",
+        "roleBasedPrefix": false,
+        "riskFlags": []
+      },
+      "aiAnalysis": {
+        "summary": "Offer verified against NovaTech Solutions corporate domain and authorized recruiter Elena Rostova.",
+        "authenticityAssessment": "likely_authentic",
+        "redFlags": [],
+        "positiveSignals": [
+          "Authorized Recruiter Confirmed"
+        ],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z",
+      "updatedAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000010",
+      "documentId": "44444444-4444-4444-8444-000000000010",
+      "extractedCompanyName": "Apex Digital Global LLC",
+      "extractedCandidateName": "Alex Rivera",
+      "extractedJobTitle": "Senior Full-Stack Web3 Developer",
+      "extractedDepartment": "Remote Treasury",
+      "extractedRecruiterName": "Brian Matthews",
+      "extractedRecruiterEmail": "apex.recruitment.desk@proton.me",
+      "extractedPhone": "+1 (305) 555-0166",
+      "extractedCompensation": {
+        "baseSalary": 260000,
+        "salaryMin": 260000,
+        "salaryMax": 260000,
+        "currency": "USD",
+        "frequency": "annual"
+      },
+      "extractedJoiningDate": "2026-12-01",
+      "extractedOfferDate": "2026-11-28",
+      "extractedReferenceId": "APX-USDT-402",
+      "overallRiskScore": 0.87,
+      "riskLevel": "critical",
+      "findings": [
+        {
+          "id": "f-10-1",
+          "category": "email",
+          "severity": "critical",
+          "title": "Anonymous ProtonMail Address Used for HR",
+          "description": "Legitimate Apex Digital Corp contacts use @apexdigital.com, not @proton.me."
+        },
+        {
+          "id": "f-10-2",
+          "category": "compliance",
+          "severity": "critical",
+          "title": "Cryptocurrency Wallet Deposit / Malware Risk",
+          "description": "Instructs candidate to download custom client and fund a crypto wallet."
+        }
+      ],
+      "consistencyScore": 0.28,
+      "completenessScore": 0.51,
+      "duplicateCount": 2,
+      "similarDocuments": [
+        {
+          "documentId": "44444444-4444-4444-8444-000000000003",
+          "fileName": "NovaTech_Careers_Onboarding_Offer_URGENT.pdf",
+          "similarityScore": 0.84,
+          "matchType": "template_structure",
+          "matchedAt": "2026-11-28T07:32:17.948Z"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "proton.me",
+        "isCorporateDomain": false,
+        "isFreeEmailProvider": true,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationName": "Apex Digital Global LLC",
+        "lookalikeScore": 0.74,
+        "lookalikeTarget": "apexdigital.com",
+        "hasValidMx": true,
+        "hasValidSpf": false,
+        "domainAgeDays": 9,
+        "riskFlags": [
+          "Unverified sender domain",
+          "High similarity to known corporate brand"
+        ]
+      },
+      "emailAnalysis": {
+        "email": "apex.recruitment.desk@proton.me",
+        "localPart": "apex.recruitment.desk",
+        "domain": "proton.me",
+        "isFreeProvider": true,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "roleBasedPrefix": true,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "CRITICAL RISK: Anonymous ProtonMail contact impersonating Apex Digital, unusually inflated $260k compensation with immediate start and mandatory wallet verification deposit.",
+        "authenticityAssessment": "likely_fraudulent",
+        "redFlags": [
+          "Anonymous ProtonMail Address Used for HR",
+          "Cryptocurrency Wallet Deposit / Malware Risk"
+        ],
+        "positiveSignals": [],
+        "toneAnalysis": "High urgency with coercive 24-hour payment deadline.",
+        "unusualClauses": [
+          "Upfront equipment/training deposit clause"
+        ]
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z",
+      "updatedAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000011",
+      "documentId": "44444444-4444-4444-8444-000000000011",
+      "extractedCompanyName": "Apex Digital Corp",
+      "extractedCandidateName": "Riley Foster",
+      "extractedJobTitle": "Enterprise Account Director",
+      "extractedDepartment": "Client Partnerships",
+      "extractedRecruiterName": "Nadia Kowalski",
+      "extractedRecruiterEmail": "nadia.k@apexdigital.com",
+      "extractedPhone": "+1 (212) 840-2924",
+      "extractedCompensation": {
+        "baseSalary": 145000,
+        "salaryMin": 140000,
+        "salaryMax": 150000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 12000
+      },
+      "extractedJoiningDate": "2027-01-11",
+      "extractedOfferDate": "2026-11-27",
+      "extractedReferenceId": "APX-2026-341",
+      "overallRiskScore": 0.36,
+      "riskLevel": "medium",
+      "findings": [
+        {
+          "id": "f-11-1",
+          "category": "domain",
+          "severity": "medium",
+          "title": "Organization Verification In Review",
+          "description": "Apex Digital Corp verification is in review; once approved this offer will clear automatically."
+        }
+      ],
+      "consistencyScore": 0.82,
+      "completenessScore": 0.88,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "apexdigital.com",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": false,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000002",
+        "matchedOrganizationName": "Apex Digital Corp",
+        "lookalikeScore": 0.02,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "nadia.k@apexdigital.com",
+        "localPart": "nadia.k",
+        "domain": "apexdigital.com",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": false,
+        "recruiterId": "33333333-3333-4333-8333-000000000007",
+        "roleBasedPrefix": false,
+        "riskFlags": [
+          "Sender email is not linked to an authorized recruiter"
+        ]
+      },
+      "aiAnalysis": {
+        "summary": "Clean offer structure on apexdigital.com, awaiting final completion of Apex Digital Corp verification.",
+        "authenticityAssessment": "inconclusive",
+        "redFlags": [],
+        "positiveSignals": [],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.78,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-28T06:32:17.948Z",
+      "updatedAt": "2026-11-28T06:32:17.948Z"
+    },
+    {
+      "id": "46444444-4444-4444-8444-000000000012",
+      "documentId": "44444444-4444-4444-8444-000000000012",
+      "extractedCompanyName": "Meridian Systems",
+      "extractedCandidateName": "Devon Morales",
+      "extractedJobTitle": "Senior Cloud Platform Engineer",
+      "extractedDepartment": "Payments Core",
+      "extractedRecruiterName": "Hannah Al-Mansoor",
+      "extractedRecruiterEmail": "hannah.almansoor@meridian-systems.com",
+      "extractedPhone": "+1 (617) 390-8145",
+      "extractedCompensation": {
+        "baseSalary": 192000,
+        "salaryMin": 188000,
+        "salaryMax": 196000,
+        "currency": "USD",
+        "frequency": "annual",
+        "signingBonus": 22000,
+        "equityGrant": "14,000 RSUs over 4 years"
+      },
+      "extractedJoiningDate": "2027-01-19",
+      "extractedOfferDate": "2026-11-28",
+      "extractedReferenceId": "MRD-OFF-2026-447",
+      "overallRiskScore": 0.05,
+      "riskLevel": "low",
+      "findings": [
+        {
+          "id": "f-12-1",
+          "category": "domain",
+          "severity": "info",
+          "title": "Secondary Official Domain Verified",
+          "description": "meridian-systems.com is verified alongside primary domain meridiansys.com."
+        }
+      ],
+      "consistencyScore": 0.98,
+      "completenessScore": 0.99,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": {
+        "domain": "meridian-systems.com",
+        "isCorporateDomain": true,
+        "isFreeEmailProvider": false,
+        "matchesVerifiedOrg": true,
+        "matchedOrganizationId": "22222222-2222-4222-8222-000000000003",
+        "matchedOrganizationName": "Meridian Systems",
+        "lookalikeScore": 0,
+        "hasValidMx": true,
+        "hasValidSpf": true,
+        "domainAgeDays": 1420,
+        "riskFlags": []
+      },
+      "emailAnalysis": {
+        "email": "hannah.almansoor@meridian-systems.com",
+        "localPart": "hannah.almansoor",
+        "domain": "meridian-systems.com",
+        "isFreeProvider": false,
+        "isDisposable": false,
+        "matchesAuthorizedRecruiter": true,
+        "recruiterId": "33333333-3333-4333-8333-000000000005",
+        "roleBasedPrefix": false,
+        "riskFlags": []
+      },
+      "aiAnalysis": {
+        "summary": "Fully verified Meridian Systems offer issued by authorized Director of Talent Acquisition Hannah Al-Mansoor.",
+        "authenticityAssessment": "likely_authentic",
+        "redFlags": [],
+        "positiveSignals": [
+          "Secondary Official Domain Verified"
+        ],
+        "toneAnalysis": "Professional, standard corporate HR legal language.",
+        "unusualClauses": []
+      },
+      "aiProvider": "offertrust-heuristic-v1",
+      "aiConfidence": 0.94,
+      "processingStages": [
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 14
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 185
+        },
+        {
+          "stage": "domain_reputation",
+          "status": "completed",
+          "durationMs": 92
+        },
+        {
+          "stage": "recruiter_registry",
+          "status": "completed",
+          "durationMs": 38
+        },
+        {
+          "stage": "risk_scoring",
+          "status": "completed",
+          "durationMs": 64
+        }
+      ],
+      "processingDuration": 393,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-28T05:32:17.948Z",
+      "updatedAt": "2026-11-28T05:32:17.948Z"
+    },
+    {
+      "id": "ana_08bb66ac-92ae-4d03-a257-37a3b09a4dbd",
+      "documentId": "f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "extractedCompanyName": null,
+      "extractedCandidateName": null,
+      "extractedJobTitle": null,
+      "extractedDepartment": null,
+      "extractedRecruiterName": null,
+      "extractedRecruiterEmail": null,
+      "extractedPhone": null,
+      "extractedCompensation": null,
+      "extractedJoiningDate": null,
+      "extractedOfferDate": null,
+      "extractedReferenceId": null,
+      "overallRiskScore": 0.05,
+      "riskLevel": "low",
+      "findings": [
+        {
+          "id": "f_3d3e6424-e2a1-4a6e-b832-00f682916c83",
+          "category": "email",
+          "severity": "low",
+          "title": "No Recruiter Email Address Provided or Extracted",
+          "description": "Unable to verify corporate email domain authenticity because no recruiter email address was found in the document or metadata.",
+          "recommendation": "Provide the recruiter email address to run corporate domain checks."
+        }
+      ],
+      "consistencyScore": 0.85,
+      "completenessScore": 0.17,
+      "duplicateCount": 0,
+      "similarDocuments": [],
+      "domainAnalysis": null,
+      "emailAnalysis": null,
+      "aiAnalysis": {
+        "summary": "LOW RISK (5/100): No severe fraud indicators detected across domain, content, and integrity checks.",
+        "authenticityAssessment": "inconclusive",
+        "redFlags": [],
+        "positiveSignals": [],
+        "toneAnalysis": "Evaluated via Rule-based Analysis (Demo Mode) heuristic patterns.",
+        "unusualClauses": []
+      },
+      "aiProvider": "Rule-based Analysis (Demo Mode)",
+      "aiConfidence": 0.9,
+      "processingStages": [
+        {
+          "stage": "file_validation",
+          "status": "completed",
+          "durationMs": 7,
+          "details": "Validated PDF artifact (214883 bytes)."
+        },
+        {
+          "stage": "sha256_fingerprint",
+          "status": "completed",
+          "durationMs": 1,
+          "details": "SHA-256 96bf58dd2a06... computed."
+        },
+        {
+          "stage": "text_extraction",
+          "status": "completed",
+          "durationMs": 3367,
+          "details": "Extracted 1290 characters from PDF (high quality)."
+        },
+        {
+          "stage": "metadata_inspection",
+          "status": "completed",
+          "durationMs": 1,
+          "details": "PDF authored with Google (PDF 1.4)."
+        },
+        {
+          "stage": "entity_extraction",
+          "status": "completed",
+          "durationMs": 30,
+          "details": "Parsed 0 email(s), 0 phone(s), 3 date(s)."
+        },
+        {
+          "stage": "duplicate_detection",
+          "status": "completed",
+          "durationMs": 46,
+          "details": "No duplicate fingerprints detected."
+        },
+        {
+          "stage": "domain_analysis",
+          "status": "skipped",
+          "durationMs": 1,
+          "details": "No sender email available for domain analysis."
+        },
+        {
+          "stage": "recruiter_verification",
+          "status": "completed",
+          "durationMs": 1,
+          "details": "Company verified: false, Domain verified: false, Recruiter verified: false."
+        },
+        {
+          "stage": "content_risk_analysis",
+          "status": "completed",
+          "durationMs": 16,
+          "details": "Risk score 0.05 (low), status: unable_to_verify."
+        },
+        {
+          "stage": "report_generation",
+          "status": "completed",
+          "durationMs": 1,
+          "details": "Generated report OT-2026-9290A6."
+        }
+      ],
+      "processingDuration": 3534,
+      "analysisVersion": "1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-29T09:22:25.367Z",
+      "updatedAt": "2026-11-29T09:22:25.367Z"
+    }
+  ],
+  "verificationReports": [
+    {
+      "id": "47444444-4444-4444-8444-000000000001",
+      "documentId": "44444444-4444-4444-8444-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1001",
+      "status": "verified",
+      "summary": "Offer letter matches verified organization NovaTech Solutions and authorized Lead Technical Recruiter Sarah Chen on official domain novatech.io.",
+      "companyVerified": true,
+      "recruiterVerified": true,
+      "domainVerified": true,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-1-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "NovaTech Solutions is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-1-2",
+          "label": "Sender Domain Authenticity",
+          "status": "passed",
+          "detail": "Evaluated domain: novatech.io"
+        },
+        {
+          "id": "chk-1-3",
+          "label": "Recruiter Authorization",
+          "status": "passed",
+          "detail": "Sarah Chen (sarah.chen@novatech.io) is an authorized recruiter."
+        },
+        {
+          "id": "chk-1-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "OfferTrust verifies organizational registry, domain ownership, and document integrity; final signature authenticity remains subject to employer portal confirmation."
+      ],
+      "recommendedActions": [
+        "Complete acceptance via NovaTech Solutions official Greenhouse/Workday candidate portal."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-22T06:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000002",
+      "documentId": "44444444-4444-4444-8444-000000000002",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1002",
+      "status": "verified",
+      "summary": "Verified authentic offer template from Meridian Systems issued by authorized Principal Security Recruiter David Park.",
+      "companyVerified": true,
+      "recruiterVerified": true,
+      "domainVerified": true,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-2-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "Meridian Systems is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-2-2",
+          "label": "Sender Domain Authenticity",
+          "status": "passed",
+          "detail": "Evaluated domain: meridiansys.com"
+        },
+        {
+          "id": "chk-2-3",
+          "label": "Recruiter Authorization",
+          "status": "passed",
+          "detail": "David Park (david.park@meridiansys.com) is an authorized recruiter."
+        },
+        {
+          "id": "chk-2-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Direct confirmation with Meridian Systems HR portal is still advised before giving notice to current employer."
+      ],
+      "recommendedActions": [
+        "Verify DocuSign envelope ID directly within your Meridian candidate dashboard."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-24T05:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000003",
+      "documentId": "44444444-4444-4444-8444-000000000003",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1003",
+      "status": "suspicious",
+      "summary": "CRITICAL RISK: Free Gmail sender impersonating NovaTech Solutions, requesting $1,450 refundable home-office equipment deposit via wire/Zelle, and matching 3 known scam templates.",
+      "companyVerified": true,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": true,
+        "metadataNotes": [
+          "PDF/image generated by consumer web editor rather than enterprise HR platform"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": [
+          "Unverified signatory block",
+          "Urgency coercion pattern"
+        ]
+      },
+      "duplicateStatus": "3_template_matches",
+      "evidenceChecklist": [
+        {
+          "id": "chk-3-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "NovaTech Solutions is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-3-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: gmail.com"
+        },
+        {
+          "id": "chk-3-3",
+          "label": "Recruiter Authorization",
+          "status": "failed",
+          "detail": "hr.novatech.onboarding@gmail.com is not an authorized recruiter."
+        },
+        {
+          "id": "chk-3-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "failed",
+          "detail": "Detected request for advance payment, deposit, or crypto transfer."
+        }
+      ],
+      "limitations": [
+        "Analysis reflects document contents and registered NovaTech domain policies."
+      ],
+      "recommendedActions": [
+        "Do NOT send money, gift cards, or SSN/banking details.",
+        "Submit a Fraud Report referencing this document to alert NovaTech Trust & Safety.",
+        "Contact Sarah Chen at sarah.chen@novatech.io only if you interviewed directly with NovaTech."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-26T04:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000004",
+      "documentId": "44444444-4444-4444-8444-000000000004",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1004",
+      "status": "needs_review",
+      "summary": "Offer uses corporate domain apexdigital.com and standard employment terms, but Apex Digital Corp organization verification is still pending DNS TXT confirmation.",
+      "companyVerified": false,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-4-1",
+          "label": "Company Verification Status",
+          "status": "warning",
+          "detail": "Apex Digital Corp is not currently verified."
+        },
+        {
+          "id": "chk-4-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: apexdigital.com"
+        },
+        {
+          "id": "chk-4-3",
+          "label": "Recruiter Authorization",
+          "status": "warning",
+          "detail": "t.brooks@apexdigital.com is not an authorized recruiter."
+        },
+        {
+          "id": "chk-4-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Cannot confirm full authenticity until Apex Digital Corp completes DNS domain verification."
+      ],
+      "recommendedActions": [
+        "Confirm recruiter identity via a scheduled video call or official company switchboard (+1 212 840 2900)."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000005",
+      "documentId": "44444444-4444-4444-8444-000000000005",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "reportCode": "OT-2026-1005",
+      "status": "verified",
+      "summary": "Authentic NovaTech Solutions offer issued on verified subdomain careers.novatech.io by authorized recruiter Marcus Vance.",
+      "companyVerified": true,
+      "recruiterVerified": true,
+      "domainVerified": true,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-5-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "NovaTech Solutions is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-5-2",
+          "label": "Sender Domain Authenticity",
+          "status": "passed",
+          "detail": "Evaluated domain: careers.novatech.io"
+        },
+        {
+          "id": "chk-5-3",
+          "label": "Recruiter Authorization",
+          "status": "passed",
+          "detail": "Marcus Vance (marcus.vance@careers.novatech.io) is an authorized recruiter."
+        },
+        {
+          "id": "chk-5-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Baseline HR audit sample verified against internal template hash."
+      ],
+      "recommendedActions": [
+        "No further action required; record archived for audit trail."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-23T07:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000006",
+      "documentId": "44444444-4444-4444-8444-000000000006",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1006",
+      "status": "suspicious",
+      "summary": "CRITICAL RISK: Typosquatted lookalike domain \"meridian-systms-hr.com\" impersonating verified company Meridian Systems and recruiter Hannah Al-Mansoor.",
+      "companyVerified": true,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": true,
+        "metadataNotes": [
+          "PDF/image generated by consumer web editor rather than enterprise HR platform"
+        ],
+        "textExtractionQuality": "medium",
+        "tamperingIndicators": [
+          "Unverified signatory block",
+          "Urgency coercion pattern"
+        ]
+      },
+      "duplicateStatus": "2_template_matches",
+      "evidenceChecklist": [
+        {
+          "id": "chk-6-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "Meridian Systems is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-6-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: meridian-systms-hr.com"
+        },
+        {
+          "id": "chk-6-3",
+          "label": "Recruiter Authorization",
+          "status": "failed",
+          "detail": "hannah@meridian-systms-hr.com is not an authorized recruiter."
+        },
+        {
+          "id": "chk-6-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "failed",
+          "detail": "Detected request for advance payment, deposit, or crypto transfer."
+        }
+      ],
+      "limitations": [
+        "OCR extraction on raster PNG image; verify original email headers (.eml) if available."
+      ],
+      "recommendedActions": [
+        "Do NOT transmit passport or banking details to meridian-systms-hr.com.",
+        "Contact Meridian Systems legitimate security team at hr-security@meridiansys.com."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-27T06:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000007",
+      "documentId": "44444444-4444-4444-8444-000000000007",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "reportCode": "OT-2026-1007",
+      "status": "unable_to_verify",
+      "summary": "Prism Analytics has an incomplete organization verification profile. No overt scam indicators found, but domain ownership is unconfirmed.",
+      "companyVerified": false,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-7-1",
+          "label": "Company Verification Status",
+          "status": "warning",
+          "detail": "Prism Analytics is not currently verified."
+        },
+        {
+          "id": "chk-7-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: prismanalytics.ai"
+        },
+        {
+          "id": "chk-7-3",
+          "label": "Recruiter Authorization",
+          "status": "warning",
+          "detail": "liam@prismanalytics.ai is not an authorized recruiter."
+        },
+        {
+          "id": "chk-7-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Unable to attest organizational identity until Prism Analytics completes verification."
+      ],
+      "recommendedActions": [
+        "Ask Prism Analytics HR to complete domain TXT verification on OfferTrust."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-21T05:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000008",
+      "documentId": "44444444-4444-4444-8444-000000000008",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1008",
+      "status": "suspicious",
+      "summary": "HIGH RISK: Issuing organization Forge Dynamics currently has REVOKED verification status due to active fraud investigation and recruiter authorization suspension.",
+      "companyVerified": false,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "1_template_matches",
+      "evidenceChecklist": [
+        {
+          "id": "chk-8-1",
+          "label": "Company Verification Status",
+          "status": "failed",
+          "detail": "Forge Dynamics is not currently verified."
+        },
+        {
+          "id": "chk-8-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: forgedynamics.co"
+        },
+        {
+          "id": "chk-8-3",
+          "label": "Recruiter Authorization",
+          "status": "failed",
+          "detail": "v.sterling@forgedynamics.co is not an authorized recruiter."
+        },
+        {
+          "id": "chk-8-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "failed",
+          "detail": "Detected request for advance payment, deposit, or crypto transfer."
+        }
+      ],
+      "limitations": [
+        "Forge Dynamics has an open appeal on their revocation; status may change upon remediation."
+      ],
+      "recommendedActions": [
+        "Do not pay any upfront training or certification fees.",
+        "Wait for official resolution of Forge Dynamics verification status before proceeding."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-27T04:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000009",
+      "documentId": "44444444-4444-4444-8444-000000000009",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "reportCode": "OT-2026-1009",
+      "status": "verified",
+      "summary": "Offer verified against NovaTech Solutions corporate domain and authorized recruiter Elena Rostova.",
+      "companyVerified": true,
+      "recruiterVerified": true,
+      "domainVerified": true,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-9-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "NovaTech Solutions is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-9-2",
+          "label": "Sender Domain Authenticity",
+          "status": "passed",
+          "detail": "Evaluated domain: novatech.io"
+        },
+        {
+          "id": "chk-9-3",
+          "label": "Recruiter Authorization",
+          "status": "passed",
+          "detail": "Elena Rostova (elena.rostova@novatech.io) is an authorized recruiter."
+        },
+        {
+          "id": "chk-9-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Standard automated verification checks completed."
+      ],
+      "recommendedActions": [
+        "Proceed via official NovaTech onboarding portal."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-25T03:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000010",
+      "documentId": "44444444-4444-4444-8444-000000000010",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "reportCode": "OT-2026-1010",
+      "status": "suspicious",
+      "summary": "CRITICAL RISK: Anonymous ProtonMail contact impersonating Apex Digital, unusually inflated $260k compensation with immediate start and mandatory wallet verification deposit.",
+      "companyVerified": false,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": true,
+        "metadataNotes": [
+          "PDF/image generated by consumer web editor rather than enterprise HR platform"
+        ],
+        "textExtractionQuality": "medium",
+        "tamperingIndicators": [
+          "Unverified signatory block",
+          "Urgency coercion pattern"
+        ]
+      },
+      "duplicateStatus": "2_template_matches",
+      "evidenceChecklist": [
+        {
+          "id": "chk-10-1",
+          "label": "Company Verification Status",
+          "status": "failed",
+          "detail": "Apex Digital Global LLC is not currently verified."
+        },
+        {
+          "id": "chk-10-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: proton.me"
+        },
+        {
+          "id": "chk-10-3",
+          "label": "Recruiter Authorization",
+          "status": "failed",
+          "detail": "apex.recruitment.desk@proton.me is not an authorized recruiter."
+        },
+        {
+          "id": "chk-10-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "failed",
+          "detail": "Detected request for advance payment, deposit, or crypto transfer."
+        }
+      ],
+      "limitations": [
+        "Image quality moderate; full headers not supplied."
+      ],
+      "recommendedActions": [
+        "Do NOT download any executable onboarding client or transfer cryptocurrency.",
+        "Report immediately via OfferTrust Fraud Center."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000011",
+      "documentId": "44444444-4444-4444-8444-000000000011",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "reportCode": "OT-2026-1011",
+      "status": "needs_review",
+      "summary": "Clean offer structure on apexdigital.com, awaiting final completion of Apex Digital Corp verification.",
+      "companyVerified": false,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-11-1",
+          "label": "Company Verification Status",
+          "status": "warning",
+          "detail": "Apex Digital Corp is not currently verified."
+        },
+        {
+          "id": "chk-11-2",
+          "label": "Sender Domain Authenticity",
+          "status": "failed",
+          "detail": "Evaluated domain: apexdigital.com"
+        },
+        {
+          "id": "chk-11-3",
+          "label": "Recruiter Authorization",
+          "status": "warning",
+          "detail": "nadia.k@apexdigital.com is not an authorized recruiter."
+        },
+        {
+          "id": "chk-11-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Awaiting final DNS check on apexdigital.com."
+      ],
+      "recommendedActions": [
+        "Verify with Apex Digital HR once organization badge is active."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-28T06:32:17.948Z"
+    },
+    {
+      "id": "47444444-4444-4444-8444-000000000012",
+      "documentId": "44444444-4444-4444-8444-000000000012",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "reportCode": "OT-2026-1012",
+      "status": "verified",
+      "summary": "Fully verified Meridian Systems offer issued by authorized Director of Talent Acquisition Hannah Al-Mansoor.",
+      "companyVerified": true,
+      "recruiterVerified": true,
+      "domainVerified": true,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "Metadata consistent with corporate HR authoring tools"
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk-12-1",
+          "label": "Company Verification Status",
+          "status": "passed",
+          "detail": "Meridian Systems is a verified organization on OfferTrust."
+        },
+        {
+          "id": "chk-12-2",
+          "label": "Sender Domain Authenticity",
+          "status": "passed",
+          "detail": "Evaluated domain: meridian-systems.com"
+        },
+        {
+          "id": "chk-12-3",
+          "label": "Recruiter Authorization",
+          "status": "passed",
+          "detail": "Hannah Al-Mansoor (hannah.almansoor@meridian-systems.com) is an authorized recruiter."
+        },
+        {
+          "id": "chk-12-4",
+          "label": "Zero Upfront Fee Compliance",
+          "status": "passed",
+          "detail": "No upfront fees or financial transfer requests found."
+        }
+      ],
+      "limitations": [
+        "Standard verification attestation completed."
+      ],
+      "recommendedActions": [
+        "Proceed with standard Meridian Systems onboarding."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-11-28T05:32:17.948Z"
+    },
+    {
+      "id": "rep_09d51d16-ac79-4426-9203-12aa391e108b",
+      "documentId": "f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "reportCode": "OT-2026-9290A6",
+      "status": "unable_to_verify",
+      "summary": "LOW RISK (5/100): No severe fraud indicators detected across domain, content, and integrity checks.",
+      "companyVerified": false,
+      "recruiterVerified": false,
+      "domainVerified": false,
+      "documentIntegrity": {
+        "sha256Verified": true,
+        "hasMetadataAnomalies": false,
+        "metadataNotes": [
+          "PDF authored with Google (PDF 1.4)."
+        ],
+        "textExtractionQuality": "high",
+        "tamperingIndicators": []
+      },
+      "duplicateStatus": "unique",
+      "evidenceChecklist": [
+        {
+          "id": "chk_de10eccd-f624-44ca-b1c9-c2577733a394",
+          "label": "Company Verification Status",
+          "status": "not_applicable",
+          "detail": "Issuing company is not yet registered in OfferTrust."
+        },
+        {
+          "id": "chk_36d63274-8909-44cd-a62d-e9f0dde90c5e",
+          "label": "Sender Domain Authenticity",
+          "status": "not_applicable",
+          "detail": "No sender email provided or extracted."
+        },
+        {
+          "id": "chk_a8497f37-2cc7-4a9c-b917-a462abcae06b",
+          "label": "Recruiter Authorization",
+          "status": "not_applicable",
+          "detail": "Recruiter email not provided."
+        },
+        {
+          "id": "chk_79dc7627-753a-4ad1-8b37-495fe66c0830",
+          "label": "Zero Upfront Fee & PII Compliance",
+          "status": "passed",
+          "detail": "No prohibited upfront fee or crypto transfer demands detected."
+        }
+      ],
+      "limitations": [
+        "Automated document analysis uses deterministic extraction and Rule-based Analysis (Demo Mode) heuristics.",
+        "Sender email domain checks were skipped because no recruiter email was supplied."
+      ],
+      "recommendedActions": [
+        "Confirm recruiter identity via a scheduled video interview or official company directory.",
+        "Request the original text-selectable PDF offer letter and corporate email headers if uncertainty remains."
+      ],
+      "isDemo": false,
+      "createdAt": "2026-11-29T09:22:25.367Z"
+    }
+  ],
+  "fraudReports": [
+    {
+      "id": "55555555-5555-4555-8555-000000000001",
+      "reporterId": "11111111-1111-4111-8111-000000000001",
+      "reportType": "payment_request",
+      "companyName": "NovaTech Solutions",
+      "recruiterName": "Julian Mercer",
+      "contactInfo": "hr.novatech.onboarding@gmail.com | +1 (917) 555-0183",
+      "emailDomain": "gmail.com",
+      "websiteUrl": "https://novatech-careers-portal.example.com",
+      "description": "Received an urgent remote Cloud Architect offer claiming to be from NovaTech Solutions via a Gmail address. Asked for a $1,450 refundable wire deposit to cover a MacBook Pro and hardware VPN token before onboarding.",
+      "evidence": {
+        "urls": [
+          "https://novatech-careers-portal.example.com"
+        ],
+        "requestedAmount": "$1,450 USD",
+        "paymentMethod": "Wire Transfer / Zelle",
+        "attachmentNames": [
+          "NovaTech_Careers_Onboarding_Offer_URGENT.pdf"
+        ],
+        "additionalNotes": "Verified with OfferTrust that NovaTech Solutions only uses @novatech.io."
+      },
+      "incidentDate": "2026-11-26",
+      "status": "evidence_confirmed",
+      "isAnonymous": false,
+      "consentToShare": true,
+      "reviewerId": "11111111-1111-4111-8111-000000000004",
+      "reviewNotes": "Confirmed brand impersonation against verified org NovaTech Solutions. Gmail alias and fake onboarding portal added to threat blocklist.",
+      "reviewedAt": "2026-11-28T07:32:17.948Z",
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z",
+      "updatedAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "55555555-5555-4555-8555-000000000002",
+      "reporterId": "11111111-1111-4111-8111-000000000001",
+      "reportType": "suspicious_domain",
+      "companyName": "Meridian Systems",
+      "recruiterName": "Hannah Al-Mansoor (Impersonated)",
+      "contactInfo": "hannah@meridian-systms-hr.com",
+      "emailDomain": "meridian-systms-hr.com",
+      "websiteUrl": "https://meridian-systms-hr.com",
+      "description": "Lookalike domain missing the \"e\" in systems (meridian-systms-hr.com) sent a fake offer letter asking for a passport scan and bank routing details prior to any live video interview.",
+      "evidence": {
+        "urls": [
+          "https://meridian-systms-hr.com"
+        ],
+        "attachmentNames": [
+          "Meridian_Systems_Lookalike_Domain_Offer.png"
+        ],
+        "additionalNotes": "WHOIS indicates domain was registered 9 days ago."
+      },
+      "incidentDate": "2026-11-27",
+      "status": "under_investigation",
+      "isAnonymous": false,
+      "consentToShare": true,
+      "reviewerId": "11111111-1111-4111-8111-000000000004",
+      "reviewNotes": "Coordinating registrar abuse takedown notice with Meridian Systems security team.",
+      "reviewedAt": "2026-11-28T01:32:17.948Z",
+      "isDemo": true,
+      "createdAt": "2026-11-27T07:32:17.948Z",
+      "updatedAt": "2026-11-28T01:32:17.948Z"
+    },
+    {
+      "id": "55555555-5555-4555-8555-000000000003",
+      "reporterId": "11111111-1111-4111-8111-000000000002",
+      "reportType": "company_impersonation",
+      "companyName": "Forge Dynamics",
+      "recruiterName": "Victor Sterling",
+      "contactInfo": "v.sterling@forgedynamics.co",
+      "emailDomain": "forgedynamics.co",
+      "websiteUrl": "https://forgedynamics.co",
+      "description": "Multiple candidates reported receiving offer letters from Forge Dynamics containing a $350 upfront robotics safety certification fee routed through an external third-party processor.",
+      "evidence": {
+        "requestedAmount": "$350 USD",
+        "paymentMethod": "Prepaid Card / External Checkout",
+        "attachmentNames": [
+          "Forge_Dynamics_Robotics_Offer_Letter.pdf"
+        ]
+      },
+      "incidentDate": "2026-11-24",
+      "status": "resolved",
+      "isAnonymous": false,
+      "consentToShare": true,
+      "reviewerId": "11111111-1111-4111-8111-000000000004",
+      "reviewNotes": "Forge Dynamics verification status revoked pending investigation and remediation of compromised recruiter credentials.",
+      "reviewedAt": "2026-11-26T07:32:17.948Z",
+      "isDemo": true,
+      "createdAt": "2026-11-24T07:32:17.948Z",
+      "updatedAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "55555555-5555-4555-8555-000000000004",
+      "reporterId": "11111111-1111-4111-8111-000000000001",
+      "reportType": "fake_offer",
+      "companyName": "Apex Digital Global LLC",
+      "recruiterName": "Brian Matthews",
+      "contactInfo": "apex.recruitment.desk@proton.me",
+      "emailDomain": "proton.me",
+      "websiteUrl": null,
+      "description": "Recruiter using ProtonMail offered $260,000 Web3 role after a Telegram text-only chat and instructed me to install a custom onboarding binary and deposit 0.15 ETH into a test wallet.",
+      "evidence": {
+        "requestedAmount": "0.15 ETH",
+        "paymentMethod": "Cryptocurrency Wallet Transfer",
+        "attachmentNames": [
+          "Unknown_Startup_Crypto_Payroll_Offer.jpg"
+        ]
+      },
+      "incidentDate": "2026-11-28",
+      "status": "pending_review",
+      "isAnonymous": true,
+      "consentToShare": true,
+      "reviewerId": null,
+      "reviewNotes": null,
+      "reviewedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z",
+      "updatedAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "55555555-5555-4555-8555-000000000005",
+      "reporterId": "11111111-1111-4111-8111-000000000001",
+      "reportType": "suspicious_interview",
+      "companyName": "Prism Analytics",
+      "recruiterName": "Unverified Telegram Bot",
+      "contactInfo": "@prism_hr_desk",
+      "emailDomain": null,
+      "websiteUrl": "https://prism-interview-check.example.org",
+      "description": "Received a calendar invite linking to an external browser extension required to join a screening interview for Prism Analytics. Suspected credential harvesting attempt.",
+      "evidence": {
+        "urls": [
+          "https://prism-interview-check.example.org"
+        ],
+        "additionalNotes": "Refused to install browser extension and reported immediately."
+      },
+      "incidentDate": "2026-11-28",
+      "status": "submitted",
+      "isAnonymous": false,
+      "consentToShare": false,
+      "reviewerId": null,
+      "reviewNotes": null,
+      "reviewedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-28T21:32:17.948Z",
+      "updatedAt": "2026-11-28T21:32:17.948Z"
+    },
+    {
+      "id": "55555555-5555-4555-8555-000000000006",
+      "reporterId": "11111111-1111-4111-8111-000000000003",
+      "reportType": "duplicate_document",
+      "companyName": "NovaTech Solutions",
+      "recruiterName": "Sarah Chen",
+      "contactInfo": "sarah.chen@novatech.io",
+      "emailDomain": "novatech.io",
+      "websiteUrl": "https://novatech.io",
+      "description": "Flagged duplicate offer PDF hash during candidate pre-check; later confirmed candidate uploaded the same official letter twice across two sessions.",
+      "evidence": {
+        "additionalNotes": "False alarm verified by HR operations."
+      },
+      "incidentDate": "2026-11-15",
+      "status": "rejected",
+      "isAnonymous": false,
+      "consentToShare": false,
+      "reviewerId": "11111111-1111-4111-8111-000000000004",
+      "reviewNotes": "Closed as benign duplicate upload by the same candidate; no impersonation or external fraud detected.",
+      "reviewedAt": "2026-11-17T07:32:17.948Z",
+      "isDemo": true,
+      "createdAt": "2026-11-15T07:32:17.948Z",
+      "updatedAt": "2026-11-17T07:32:17.948Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "56555555-5555-4555-8555-000000000001",
+      "fraudReportId": "55555555-5555-4555-8555-000000000001",
+      "verificationReportId": "47444444-4444-4444-8444-000000000003",
+      "type": "document",
+      "description": "Fraudulent NovaTech PDF demanding $1,450 laptop deposit",
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000003.pdf",
+      "contentHash": "ebd269b5d3bbd62e1b47777b7c71981c58b63c5901984eeeee38d5ffc94c77f7",
+      "submittedBy": "11111111-1111-4111-8111-000000000001",
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "56555555-5555-4555-8555-000000000002",
+      "fraudReportId": "55555555-5555-4555-8555-000000000002",
+      "verificationReportId": "47444444-4444-4444-8444-000000000006",
+      "type": "screenshot",
+      "description": "Screenshot of impersonated Meridian Systems offer from meridian-systms-hr.com",
+      "storagePath": "uploads/demo/44444444-4444-4444-8444-000000000006.png",
+      "contentHash": "48da1913ef349f49278e9c2c4ff7cf0488dba6cdfbce7d7946f38cba53e83759",
+      "submittedBy": "11111111-1111-4111-8111-000000000001",
+      "isDemo": true,
+      "createdAt": "2026-11-27T07:32:17.948Z"
+    },
+    {
+      "id": "56555555-5555-4555-8555-000000000003",
+      "fraudReportId": "55555555-5555-4555-8555-000000000004",
+      "verificationReportId": "47444444-4444-4444-8444-000000000010",
+      "type": "url",
+      "description": "ProtonMail correspondence and crypto wallet funding instruction",
+      "storagePath": null,
+      "contentHash": "37d4d8817508410e55c2bcd5c29ae9365eb7ebc03277b0f7878444b517e1c135",
+      "submittedBy": "11111111-1111-4111-8111-000000000001",
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    }
+  ],
+  "compensationRecords": [
+    {
+      "id": "66666666-6666-4666-8666-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "jobRole": "Senior Distributed Systems Engineer",
+      "industry": "Cloud Infrastructure",
+      "location": "San Francisco, CA",
+      "experienceYears": 6,
+      "companyName": "NovaTech Solutions",
+      "salaryMin": 185000,
+      "salaryMax": 195000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 25000,
+        "annualBonus": 18000,
+        "equityValue": 60000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-15T07:32:17.948Z",
+      "updatedAt": "2026-11-15T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000002",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "jobRole": "Staff Application Security Engineer",
+      "industry": "Cybersecurity & FinTech",
+      "location": "Boston, MA (Remote)",
+      "experienceYears": 7,
+      "companyName": "Meridian Systems",
+      "salaryMin": 205000,
+      "salaryMax": 215000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 30000,
+        "annualBonus": 31500,
+        "equityValue": 75000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-16T07:32:17.948Z",
+      "updatedAt": "2026-11-16T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000003",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "jobRole": "Lead Technical Recruiter",
+      "industry": "Cloud Infrastructure",
+      "location": "Seattle, WA",
+      "experienceYears": 9,
+      "companyName": "NovaTech Solutions",
+      "salaryMin": 145000,
+      "salaryMax": 160000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 10000,
+        "annualBonus": 15000,
+        "equityValue": 25000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-17T07:32:17.948Z",
+      "updatedAt": "2026-11-17T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000004",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "jobRole": "Technical Product Manager",
+      "industry": "Digital Marketing & AdTech",
+      "location": "New York, NY",
+      "experienceYears": 5,
+      "companyName": "Apex Digital Corp",
+      "salaryMin": 155000,
+      "salaryMax": 165000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 15000,
+        "annualBonus": 20000,
+        "equityValue": 30000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-18T07:32:17.948Z",
+      "updatedAt": "2026-11-18T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000005",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "jobRole": "Senior Data Scientist",
+      "industry": "Data Science & AI",
+      "location": "Chicago, IL",
+      "experienceYears": 5,
+      "companyName": "Prism Analytics",
+      "salaryMin": 160000,
+      "salaryMax": 175000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 10000,
+        "annualBonus": 16000,
+        "equityValue": 35000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-19T07:32:17.948Z",
+      "updatedAt": "2026-11-19T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000006",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "jobRole": "Staff ML Infrastructure Engineer",
+      "industry": "Cloud Infrastructure",
+      "location": "San Francisco, CA",
+      "experienceYears": 8,
+      "companyName": "NovaTech Solutions",
+      "salaryMin": 215000,
+      "salaryMax": 230000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 35000,
+        "annualBonus": 25000,
+        "equityValue": 90000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-20T07:32:17.948Z",
+      "updatedAt": "2026-11-20T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000007",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "jobRole": "Enterprise Account Director",
+      "industry": "Digital Marketing & AdTech",
+      "location": "New York, NY",
+      "experienceYears": 7,
+      "companyName": "Apex Digital Corp",
+      "salaryMin": 140000,
+      "salaryMax": 155000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 12000,
+        "annualBonus": 65000,
+        "equityValue": 20000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-21T07:32:17.948Z",
+      "updatedAt": "2026-11-21T07:32:17.948Z"
+    },
+    {
+      "id": "66666666-6666-4666-8666-000000000008",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "jobRole": "Senior Cloud Platform Engineer",
+      "industry": "Cybersecurity & FinTech",
+      "location": "Austin, TX (Hybrid)",
+      "experienceYears": 6,
+      "companyName": "Meridian Systems",
+      "salaryMin": 185000,
+      "salaryMax": 198000,
+      "currency": "USD",
+      "compensationType": "annual",
+      "additionalComp": {
+        "signingBonus": 22000,
+        "annualBonus": 24000,
+        "equityValue": 55000,
+        "equitySchedule": "4-year vest / 1-year cliff"
+      },
+      "isDemo": true,
+      "createdAt": "2026-11-22T07:32:17.948Z",
+      "updatedAt": "2026-11-22T07:32:17.948Z"
+    }
+  ],
+  "consentRecords": [
+    {
+      "id": "67666666-6666-4666-8666-000000000001",
+      "compensationId": "66666666-6666-4666-8666-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": false,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": false,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-15T07:32:17.948Z",
+      "updatedAt": "2026-11-15T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000002",
+      "compensationId": "66666666-6666-4666-8666-000000000002",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": true,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": true,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-16T07:32:17.948Z",
+      "updatedAt": "2026-11-16T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000003",
+      "compensationId": "66666666-6666-4666-8666-000000000003",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": true,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": true,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-17T07:32:17.948Z",
+      "updatedAt": "2026-11-17T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000004",
+      "compensationId": "66666666-6666-4666-8666-000000000004",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": false,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": false,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-18T07:32:17.948Z",
+      "updatedAt": "2026-11-18T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000005",
+      "compensationId": "66666666-6666-4666-8666-000000000005",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": false,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": true,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-19T07:32:17.948Z",
+      "updatedAt": "2026-11-19T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000006",
+      "compensationId": "66666666-6666-4666-8666-000000000006",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": true,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": true,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-20T07:32:17.948Z",
+      "updatedAt": "2026-11-20T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000007",
+      "compensationId": "66666666-6666-4666-8666-000000000007",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": false,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": true,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-21T07:32:17.948Z",
+      "updatedAt": "2026-11-21T07:32:17.948Z"
+    },
+    {
+      "id": "67666666-6666-4666-8666-000000000008",
+      "compensationId": "66666666-6666-4666-8666-000000000008",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "shareRole": true,
+      "shareIndustry": true,
+      "shareLocation": true,
+      "shareCompany": true,
+      "shareExperience": true,
+      "shareSalaryRange": true,
+      "isAnonymized": true,
+      "isPublic": true,
+      "expiresAt": "2027-11-29T07:32:17.948Z",
+      "revokedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-22T07:32:17.948Z",
+      "updatedAt": "2026-11-22T07:32:17.948Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "77777777-7777-4777-8777-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "type": "verification_complete",
+      "title": "Offer Verified: NovaTech Solutions",
+      "message": "Report OT-2026-1001 is complete. NovaTech Solutions and recruiter Sarah Chen are verified.",
+      "link": "/reports/47444444-4444-4444-8444-000000000001",
+      "isRead": true,
+      "isDemo": true,
+      "createdAt": "2026-11-22T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000002",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "type": "security_alert",
+      "title": "Critical Risk Detected in Uploaded Offer",
+      "message": "NovaTech_Careers_Onboarding_Offer_URGENT.pdf triggered critical impersonation and upfront deposit alerts.",
+      "link": "/reports/47444444-4444-4444-8444-000000000003",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000003",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "type": "fraud_report_update",
+      "title": "Fraud Report Evidence Confirmed",
+      "message": "Your report regarding hr.novatech.onboarding@gmail.com has been confirmed by Trust & Safety.",
+      "link": "/fraud-reports/55555555-5555-4555-8555-000000000001",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000004",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "type": "consent_request",
+      "title": "Benchmark Privacy Checkup",
+      "message": "Your Senior Distributed Systems Engineer compensation entry remains private (isPublic: false). Review sharing preferences anytime.",
+      "link": "/compensation",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-29T01:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000005",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "type": "security_alert",
+      "title": "Brand Impersonation Alert: NovaTech Solutions",
+      "message": "A new candidate report flagged hr.novatech.onboarding@gmail.com impersonating NovaTech recruiting.",
+      "link": "/fraud-reports/55555555-5555-4555-8555-000000000001",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-27T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000006",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "type": "company_verified",
+      "title": "NovaTech Solutions Domains Attested",
+      "message": "novatech.io and careers.novatech.io passed automated DMARC and TXT verification checks.",
+      "link": "/organizations/22222222-2222-4222-8222-000000000001",
+      "isRead": true,
+      "isDemo": true,
+      "createdAt": "2026-10-20T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000007",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "type": "report_update",
+      "title": "Apex Digital Corp Verification In Review",
+      "message": "Your corporate registration document was accepted. Add the DNS TXT record to finalize domain verification.",
+      "link": "/organizations/22222222-2222-4222-8222-000000000002",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000008",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "type": "security_alert",
+      "title": "Forge Dynamics Verification Revoked",
+      "message": "Forge Dynamics verification status was revoked following confirmed fee-request complaints. Appeal #99999999 is under review.",
+      "link": "/organizations/22222222-2222-4222-8222-000000000005",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000009",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "type": "fraud_report_update",
+      "title": "New Fraud Report Requires Triage",
+      "message": "Anonymous report submitted against apex.recruitment.desk@proton.me (crypto wallet deposit demand).",
+      "link": "/admin/fraud-reports",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "77777777-7777-4777-8777-000000000010",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "type": "system",
+      "title": "Reinstatement Appeal Submitted",
+      "message": "Forge Dynamics submitted remediation evidence for organization verification appeal.",
+      "link": "/admin/appeals",
+      "isRead": false,
+      "isDemo": true,
+      "createdAt": "2026-11-28T23:32:17.948Z"
+    },
+    {
+      "id": "notif_7ca209c1-3ae0-4581-9324-b284b1419de8",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "type": "verification_complete",
+      "title": "Verification Complete: Aryan Maneshwar.pdf",
+      "message": "OT-2026-9290A6 completed with status \"unable to verify\" (low risk).",
+      "link": "/verify/f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "isRead": false,
+      "createdAt": "2026-11-29T09:22:25.367Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "88888888-8888-4888-8888-000000000001",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "admin.verify_org",
+      "entityType": "organization",
+      "entityId": "22222222-2222-4222-8222-000000000003",
+      "details": {
+        "targetName": "Meridian Systems",
+        "previousStatus": "pending",
+        "newStatus": "verified",
+        "reason": "DNS TXT and DMARC policy confirmed"
+      },
+      "ipAddress": "10.24.8.14",
+      "userAgent": "OfferTrust-AdminConsole/1.0",
+      "isDemo": true,
+      "createdAt": "2026-08-31T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000002",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "admin.verify_org",
+      "entityType": "organization",
+      "entityId": "22222222-2222-4222-8222-000000000001",
+      "details": {
+        "targetName": "NovaTech Solutions",
+        "previousStatus": "pending",
+        "newStatus": "verified",
+        "reason": "Verified domains novatech.io and careers.novatech.io"
+      },
+      "ipAddress": "10.24.8.14",
+      "userAgent": "OfferTrust-AdminConsole/1.0",
+      "isDemo": true,
+      "createdAt": "2026-10-20T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000003",
+      "userId": "11111111-1111-4111-8111-000000000002",
+      "action": "recruiter.authorize",
+      "entityType": "recruiter",
+      "entityId": "33333333-3333-4333-8333-000000000002",
+      "details": {
+        "targetName": "Marcus Vance",
+        "newStatus": "authorized"
+      },
+      "ipAddress": "192.168.14.22",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-10-25T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000004",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "document.upload",
+      "entityType": "document",
+      "entityId": "44444444-4444-4444-8444-000000000001",
+      "details": {
+        "targetName": "NovaTech_Senior_Distributed_Systems_Offer_2026.pdf",
+        "metadata": {
+          "fileSize": 248920
+        }
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-22T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000005",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "document.analyze",
+      "entityType": "document_analysis",
+      "entityId": "46444444-4444-4444-8444-000000000001",
+      "details": {
+        "targetName": "NovaTech_Senior_Distributed_Systems_Offer_2026.pdf",
+        "newStatus": "low",
+        "metadata": {
+          "overallRiskScore": 0.06,
+          "reportCode": "OT-2026-1001"
+        }
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "OfferTrust-Pipeline/1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-22T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000006",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "admin.revoke_org",
+      "entityType": "organization",
+      "entityId": "22222222-2222-4222-8222-000000000005",
+      "details": {
+        "targetName": "Forge Dynamics",
+        "previousStatus": "verified",
+        "newStatus": "revoked",
+        "reason": "Confirmed upfront certification fee fraud reports"
+      },
+      "ipAddress": "10.24.8.14",
+      "userAgent": "OfferTrust-AdminConsole/1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000007",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "document.upload",
+      "entityType": "document",
+      "entityId": "44444444-4444-4444-8444-000000000003",
+      "details": {
+        "targetName": "NovaTech_Careers_Onboarding_Offer_URGENT.pdf",
+        "metadata": {
+          "riskLevel": "critical"
+        }
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000008",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "fraud_report.create",
+      "entityType": "fraud_report",
+      "entityId": "55555555-5555-4555-8555-000000000001",
+      "details": {
+        "targetName": "hr.novatech.onboarding@gmail.com",
+        "newStatus": "submitted"
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-26T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000009",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "fraud_report.review",
+      "entityType": "fraud_report",
+      "entityId": "55555555-5555-4555-8555-000000000001",
+      "details": {
+        "previousStatus": "under_investigation",
+        "newStatus": "evidence_confirmed",
+        "reason": "Confirmed impersonation of NovaTech Solutions"
+      },
+      "ipAddress": "10.24.8.14",
+      "userAgent": "OfferTrust-AdminConsole/1.0",
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000010",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "fraud_report.create",
+      "entityType": "fraud_report",
+      "entityId": "55555555-5555-4555-8555-000000000002",
+      "details": {
+        "targetName": "meridian-systms-hr.com",
+        "newStatus": "submitted"
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-27T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000011",
+      "userId": "11111111-1111-4111-8111-000000000003",
+      "action": "appeal.submit",
+      "entityType": "appeal",
+      "entityId": "99999999-9999-4999-8999-000000000001",
+      "details": {
+        "targetName": "Forge Dynamics",
+        "newStatus": "submitted",
+        "reason": "Submitted security remediation proof"
+      },
+      "ipAddress": "198.51.100.42",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000012",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "compensation.submit",
+      "entityType": "compensation_record",
+      "entityId": "66666666-6666-4666-8666-000000000001",
+      "details": {
+        "targetName": "Senior Distributed Systems Engineer",
+        "metadata": {
+          "isPublic": false,
+          "isAnonymized": true
+        }
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-15T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000013",
+      "userId": "11111111-1111-4111-8111-000000000001",
+      "action": "consent.update",
+      "entityType": "consent_record",
+      "entityId": "67666666-6666-4666-8666-000000000002",
+      "details": {
+        "previousStatus": "private",
+        "newStatus": "anonymized_public"
+      },
+      "ipAddress": "172.16.4.19",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-16T07:32:17.948Z"
+    },
+    {
+      "id": "88888888-8888-4888-8888-000000000014",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "user.login",
+      "entityType": "user",
+      "entityId": "11111111-1111-4111-8111-000000000004",
+      "details": {
+        "targetName": "admin@demo.com"
+      },
+      "ipAddress": "10.24.8.14",
+      "userAgent": "Mozilla/5.0",
+      "isDemo": true,
+      "createdAt": "2026-11-29T06:32:17.948Z"
+    },
+    {
+      "id": "audit_a307b0d4-03dc-4aac-a581-1c57f7dda25f",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "document.upload",
+      "entityType": "document",
+      "entityId": "f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "details": {
+        "targetName": "Aryan Maneshwar.pdf",
+        "newStatus": "uploaded",
+        "metadata": {
+          "fileType": "pdf",
+          "fileSize": 214883,
+          "sha256Prefix": "96bf58dd2a06"
+        }
+      },
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-11-29T09:22:16.379Z"
+    },
+    {
+      "id": "audit_37eeda45-6434-46c6-8552-8849b8205388",
+      "userId": "11111111-1111-4111-8111-000000000004",
+      "action": "document.verify",
+      "entityType": "document",
+      "entityId": "f19e2b83-5f0a-4b79-809d-868e84a26f63",
+      "details": {
+        "previousStatus": "uploaded",
+        "newStatus": "analyzed",
+        "targetName": "Aryan Maneshwar.pdf",
+        "metadata": {
+          "reportId": "rep_09d51d16-ac79-4426-9203-12aa391e108b",
+          "reportCode": "OT-2026-9290A6",
+          "verificationStatus": "unable_to_verify",
+          "riskLevel": "low",
+          "riskScore": 0.05
+        }
+      },
+      "ipAddress": null,
+      "userAgent": null,
+      "createdAt": "2026-11-29T09:22:25.367Z"
+    }
+  ],
+  "appeals": [
+    {
+      "id": "99999999-9999-4999-8999-000000000001",
+      "fraudReportId": null,
+      "organizationVerificationId": "23222222-2222-4222-8222-000000000005",
+      "appellantId": "11111111-1111-4111-8111-000000000003",
+      "reason": "Forge Dynamics has terminated the external agency contract linked to Victor Sterling and rotated all HR SSO credentials. Requesting reinstatement review after DNS TXT verification.",
+      "evidence": {
+        "statement": "Incident remediation report attached. All offer templates now require DocuSign corporate SSO.",
+        "supportingDocs": [
+          "forge-remediation-summary-2026.pdf"
+        ],
+        "domainVerificationCode": "offertrust-site-verification=fd_remediate_9012"
+      },
+      "status": "under_review",
+      "reviewerId": "11111111-1111-4111-8111-000000000004",
+      "decision": null,
+      "decidedAt": null,
+      "isDemo": true,
+      "createdAt": "2026-11-28T07:32:17.948Z",
+      "updatedAt": "2026-11-28T23:32:17.948Z"
+    },
+    {
+      "id": "99999999-9999-4999-8999-000000000002",
+      "fraudReportId": "55555555-5555-4555-8555-000000000006",
+      "organizationVerificationId": null,
+      "appellantId": "11111111-1111-4111-8111-000000000002",
+      "reason": "Confirming that the duplicate document alert on reference NVT-2026-88412 was triggered by a candidate re-uploading their own legitimate letter.",
+      "evidence": {
+        "statement": "Internal Greenhouse audit confirms single valid issuance."
+      },
+      "status": "overturned",
+      "reviewerId": "11111111-1111-4111-8111-000000000004",
+      "decision": "Fraud flag cleared; duplicate hash marked as authorized candidate re-check.",
+      "decidedAt": "2026-11-17T07:32:17.948Z",
+      "isDemo": true,
+      "createdAt": "2026-11-16T07:32:17.948Z",
+      "updatedAt": "2026-11-17T07:32:17.948Z"
+    }
+  ]
+}

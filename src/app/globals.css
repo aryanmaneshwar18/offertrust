@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #080D18;
+  --color-navy: #101B2D;
+  --color-slate: #19283C;
+  --color-cyan: #18D5E5;
+  --color-emerald: #32D583;
+  --color-amber: #F5B942;
+  --color-coral: #F36B72;
+  --color-offwhite: #EAF0F8;
+
+  --color-background: #080D18;
+  --color-surface: #101B2D;
+  --color-surface-elevated: #19283C;
+  --color-foreground: #EAF0F8;
+  --color-muted: #6F829E;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --animate-pulse-cyan: pulse-cyan 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-shimmer: shimmer 1.8s linear infinite;
+  --animate-fade-in: fade-in 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-slide-up: slide-up 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-scan-line: scan-line 3.5s linear infinite;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #080D18;
+    color: #EAF0F8;
+  }
+
+  body {
+    background-color: #080D18;
+    color: #EAF0F8;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(24, 213, 229, 0.28);
+    color: #EAF0F8;
+  }
+
+  :focus-visible {
+    outline: 2px solid #18D5E5;
+    outline-offset: 2px;
+  }
+
+  /* Custom cybersecurity scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080D18;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #19283C;
+    border-radius: 9999px;
+    border: 2px solid #080D18;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(24, 213, 229, 0.45);
+  }
+}
+
+/* Keyframes */
+@keyframes pulse-cyan {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(24, 213, 229, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(24, 213, 229, 0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes scan-line {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(400%);
+    opacity: 0;
+  }
+}
+
+/* Surface & Visual Utilities */
+.glass {
+  background: linear-gradient(
+    145deg,
+    rgba(25, 40, 60, 0.56) 0%,
+    rgba(16, 27, 45, 0.78) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(234, 240, 248, 0.1);
+  box-shadow: 0 8px 32px rgba(4, 8, 16, 0.45), inset 0 1px 0 rgba(234, 240, 248, 0.06);
+}
+
+.gradient-mesh {
+  background-color: #080D18;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(24, 213, 229, 0.14) 0px, transparent 48%),
+    radial-gradient(at 85% 20%, rgba(50, 213, 131, 0.09) 0px, transparent 44%),
+    radial-gradient(at 55% 85%, rgba(25, 40, 60, 0.55) 0px, transparent 52%);
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(234, 240, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(234, 240, 248, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.glow-cyan {
+  box-shadow: 0 0 24px rgba(24, 213, 229, 0.25), 0 0 6px rgba(24, 213, 229, 0.18);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 24px rgba(50, 213, 131, 0.24), 0 0 6px rgba(50, 213, 131, 0.16);
+}
+
+.glow-amber {
+  box-shadow: 0 0 24px rgba(245, 185, 66, 0.24), 0 0 6px rgba(245, 185, 66, 0.16);
+}
+
+.glow-coral {
+  box-shadow: 0 0 24px rgba(243, 107, 114, 0.26), 0 0 6px rgba(243, 107, 114, 0.18);
+}
+
+.shimmer-surface {
+  background: linear-gradient(
+    90deg,
+    rgba(25, 40, 60, 0.55) 25%,
+    rgba(38, 60, 88, 0.78) 50%,
+    rgba(25, 40, 60, 0.55) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .shimmer-surface {
+    animation: none;
+  }
+}
