@@ -28,27 +28,33 @@ export async function GET() {
     const authResult = await requireAuth();
     if (!authResult.ok) return authResult.response;
 
-    const { userId, user, email, role, session, db } = authResult.ctx;
+    const { userId, user, email, role, db } = authResult.ctx;
     const safeUser = user
       ? sanitizeUser(user)
       : {
           id: userId,
-          email: email || session.user.email || "",
+          email: email || "",
           role,
-          emailVerified: Boolean(session.user.isEmailVerified),
+          emailVerified: true,
           isActive: true,
           createdAt: new Date().toISOString(),
           updatedAt: new Date().toISOString(),
           lastLoginAt: null,
         };
 
-    const profile =
+    const profile: UserProfile =
       db.userProfiles.find((p) => p.userId === userId) ?? {
         id: `profile-${userId}`,
         userId,
-        firstName: session.user.firstName || "Trust",
-        lastName: session.user.lastName || "Member",
-        displayName: session.user.name || undefined,
+        firstName: "Trust",
+        lastName: "Member",
+        displayName: email || "Trust Member",
+        avatarUrl: null,
+        phone: null,
+        location: null,
+        industry: null,
+        experience: null,
+        bio: null,
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString(),
       };
