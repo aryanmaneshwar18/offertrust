@@ -212,6 +212,17 @@
 /* Light Theme Support (WCAG AA compliant, toggled via html.light) */
 html.light {
   color-scheme: light;
+  --color-offwhite: #0f172a;
+  --color-obsidian: #f1f5f9;
+  --color-navy: #ffffff;
+  --color-slate-blue: #cbd5e1;
+}
+
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4 {
+  color: #0f172a !important;
 }
 
 html.light body {
