@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import { Providers } from "./providers";
 import "./globals.css";
 
-const inter = Inter({
+const spaceGrotesk = Space_Grotesk({
   variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
@@ -50,7 +50,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${jetbrainsMono.variable} h-full dark antialiased`}
+      className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full dark antialiased`}
     >
       <body className="min-h-full bg-[#080D18] font-sans text-[#EAF0F8] selection:bg-[#18D5E5]/30 selection:text-[#EAF0F8]">
         <a

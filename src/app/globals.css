@@ -209,37 +209,39 @@
   }
 }
 
-/* Light Theme Support (toggled via html.light) */
+/* Light Theme Support (WCAG AA compliant, toggled via html.light) */
 html.light {
   color-scheme: light;
 }
 
 html.light body {
-  background-color: #f4f7fb !important;
+  background-color: #f1f5f9 !important;
   color: #0f172a !important;
 }
 
 html.light .glass,
-html.light .glass-strong {
-  background-color: rgba(255, 255, 255, 0.92) !important;
-  border-color: rgba(15, 23, 42, 0.12) !important;
+html.light .glass-strong,
+html.light [class*="bg-[#101B2D]"],
+html.light [class*="bg-[#0D1626]"],
+html.light [class*="bg-[#0B1220]"] {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  border-color: #cbd5e1 !important;
   color: #0f172a !important;
-  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 14px rgba(15, 23, 42, 0.04);
 }
 
 html.light [class*="bg-[#080D18]"] {
-  background-color: #f4f7fb !important;
-}
-
-html.light [class*="bg-[#101B2D]"] {
-  background-color: #ffffff !important;
+  background-color: #f1f5f9 !important;
+  background-image: none !important;
 }
 
 html.light [class*="bg-[#19283C]"] {
-  background-color: #e8eef6 !important;
+  background-color: #e2e8f0 !important;
 }
 
-html.light [class*="border-[#19283C]"] {
+html.light [class*="border-[#19283C]"],
+html.light [class*="border-slate-"] {
   border-color: #cbd5e1 !important;
 }
 
@@ -248,10 +250,33 @@ html.light .text-white {
   color: #0f172a !important;
 }
 
+html.light [class*="text-[#EAF0F8]/8"],
 html.light [class*="text-[#EAF0F8]/7"],
-html.light [class*="text-[#EAF0F8]/6"],
-html.light [class*="text-[#EAF0F8]/5"] {
+html.light [class*="text-[#EAF0F8]/6"] {
+  color: #334155 !important;
+}
+
+html.light [class*="text-[#EAF0F8]/5"],
+html.light [class*="text-[#EAF0F8]/4"],
+html.light [class*="text-[#EAF0F8]/3"] {
   color: #475569 !important;
+}
+
+/* Preserve readable accent & status colors on light surfaces */
+html.light [class*="text-[#18D5E5]"] {
+  color: #0e7490 !important;
+}
+
+html.light [class*="text-[#32D583]"] {
+  color: #047857 !important;
+}
+
+html.light [class*="text-[#F5B942]"] {
+  color: #b45309 !important;
+}
+
+html.light [class*="text-[#F36B72]"] {
+  color: #be123c !important;
 }
 
 html.light input,
@@ -259,12 +284,17 @@ html.light textarea,
 html.light select {
   background-color: #ffffff !important;
   color: #0f172a !important;
-  border-color: #cbd5e1 !important;
+  border-color: #94a3b8 !important;
 }
 
 html.light input::placeholder,
 html.light textarea::placeholder {
-  color: #64748b !important;
+  color: #475569 !important;
+}
+
+html.light button:disabled,
+html.light [aria-disabled="true"] {
+  opacity: 0.55 !important;
 }
 
 /* Smooth GPU-composited UI transitions */
