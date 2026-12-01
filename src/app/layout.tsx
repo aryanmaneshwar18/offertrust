@@ -80,16 +80,28 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebSite",
-              name: "OfferTrust",
-              url: "https://offertrust-sable.vercel.app",
-              description:
-                "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
-              dateModified: "2026-12-01",
-              sameAs: ["https://github.com/aryanmaneshwar18/offertrust"],
-            }),
+            __html: JSON.stringify([
+              {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                name: "OfferTrust",
+                url: "https://offertrust-sable.vercel.app",
+                description:
+                  "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
+                dateModified: "2026-12-01",
+                sameAs: ["https://github.com/aryanmaneshwar18/offertrust"],
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                name: "OfferTrust",
+                applicationCategory: "SecurityApplication",
+                operatingSystem: "Web",
+                url: "https://offertrust-sable.vercel.app",
+                description:
+                  "10-stage recruitment offer verification, SHA-256 fingerprinting, domain authenticity checks, and privacy-by-default compensation transparency.",
+              },
+            ]),
           }}
         />
         <Providers>{children}</Providers>

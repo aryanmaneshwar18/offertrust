@@ -98,8 +98,10 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#19283C] pt-6 text-xs text-[#EAF0F8]/50 sm:flex-row sm:items-center">
           <p>
-            © 2026 OfferTrust Security. Demo Platform —
-            Privacy-first recruitment verification.
+            © 2026 OfferTrust Security. Demo Platform —{" "}
+            <Link href="/security" className="underline hover:text-[#18D5E5]">
+              Privacy Policy &amp; Security
+            </Link>
           </p>
           <p className="font-mono text-[11px] text-[#EAF0F8]/45">
             SHA-256 INTEGRITY • ZERO-TRUST SESSION ARCHITECTURE
