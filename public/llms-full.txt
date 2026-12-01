@@ -1,0 +1,21 @@
+# OfferTrust — Full Public Digest
+
+> Every Offer Deserves to Be Trusted.
+
+OfferTrust is a recruitment offer verification and trust intelligence platform built with Next.js 16, TypeScript, and NextAuth v5.
+
+## 10-Stage Document Verification Pipeline
+1. File Integrity & Format Check (PDF, PNG, JPG up to 10 MB)
+2. SHA-256 Cryptographic Fingerprint
+3. Document Text Extraction
+4. Metadata & Producer Audit
+5. Offer Entity Parsing (emails, phones, dates, reference IDs, compensation)
+6. Fingerprint & Template Matching (Jaccard similarity)
+7. Corporate Domain & Lookalike Check (free webmail, disposable, typosquatting)
+8. Organization & Recruiter Registry Cross-Reference
+9. Heuristic & Fraud Rule Engine (clearly labeled Rule-based Analysis (Demo Mode))
+10. Trust Score & Report Sealing
+
+## Privacy & Governance
+- Compensation records are private by default and enforce k-anonymity (minimum group size 3) for aggregated market insights.
+- Fraud reports follow an evidence-reviewed lifecycle (`submitted` -> `pending_review` -> `under_investigation` -> `evidence_confirmed` / `rejected` / `resolved`) with appeals support; no automatic public blacklists.

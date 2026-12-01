@@ -1,0 +1,4 @@
+User-agent: *
+Allow-action: read
+Disallow-action: write
+Contact: https://github.com/aryanmaneshwar18/offertrust

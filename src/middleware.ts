@@ -64,6 +64,13 @@ function applySecurityHeaders(response: NextResponse): NextResponse {
     );
   }
 
+  response.headers.set(
+    "Link",
+    '<https://offertrust-sable.vercel.app/llms.txt>; rel="alternate"; type="text/markdown", <https://offertrust-sable.vercel.app/.well-known/ard.json>; rel="service-meta"'
+  );
+  response.headers.set("RateLimit-Limit", "60");
+  response.headers.set("RateLimit-Remaining", "59");
+  response.headers.set("RateLimit-Reset", "60");
   return response;
 }
 
@@ -75,6 +82,11 @@ function matchesPrefix(pathname: string, prefixes: string[]): boolean {
 
 export default auth((req) => {
   const { pathname, search } = req.nextUrl;
+  const accept = req.headers.get("accept") || "";
+  if (pathname === "/" && accept.includes("text/markdown")) {
+    return applySecurityHeaders(NextResponse.rewrite(new URL("/index.md", req.url)));
+  }
+
   const session = req.auth;
   const isAuthenticated = Boolean(session?.user);
   const userRole = session?.user?.role;

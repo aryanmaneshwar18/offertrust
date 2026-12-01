@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>OfferTrust — Recruitment Trust Intelligence Network</title>
+    <link>https://offertrust-sable.vercel.app</link>
+    <description>Offer verification, recruiter authorization, and recruitment fraud defense platform.</description>
+    <item>
+      <title>OfferTrust Home</title>
+      <link>https://offertrust-sable.vercel.app/</link>
+      <description>Every Offer Deserves to Be Trusted. Verify recruitment offers and identify suspicious documents.</description>
+    </item>
+    <item>
+      <title>How OfferTrust Works</title>
+      <link>https://offertrust-sable.vercel.app/how-it-works</link>
+      <description>10-stage document verification pipeline, SHA-256 fingerprinting, and appeals governance.</description>
+    </item>
+    <item>
+      <title>Security &amp; Privacy Architecture</title>
+      <link>https://offertrust-sable.vercel.app/security</link>
+      <description>Zero-trust session architecture, k-anonymity compensation vault, and immutable audit logs.</description>
+    </item>
+  </channel>
+</rss>

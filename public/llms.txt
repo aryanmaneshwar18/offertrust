@@ -1,0 +1,13 @@
+# OfferTrust (offertrust-sable.vercel.app)
+
+> Every Offer Deserves to Be Trusted. Verify recruitment offers, identify suspicious documents, and make career decisions with confidence.
+
+## Core Pages
+- [Home](https://offertrust-sable.vercel.app/): Landing overview of OfferTrust's 10-stage verification pipeline, trust network, and privacy-by-default compensation vault.
+- [How It Works](https://offertrust-sable.vercel.app/how-it-works): Step-by-step walkthrough of offer letter ingestion, SHA-256 fingerprinting, domain analysis, and appeals governance.
+- [Security & Privacy](https://offertrust-sable.vercel.app/security): Encryption, RBAC, audit logging, and k-anonymity privacy architecture.
+- [Verify an Offer](https://offertrust-sable.vercel.app/verify): Upload PDF, PNG, or JPG offer letters (up to 10 MB) for 10-stage verification.
+- [Organizations](https://offertrust-sable.vercel.app/organizations): Directory of organizations and verification statuses.
+- [Trust Network](https://offertrust-sable.vercel.app/trust-network): Interactive graph connecting companies, recruiters, documents, and verification records.
+- [Authentication Guide](https://offertrust-sable.vercel.app/auth.md): Session authentication and demo workspace access details.
+- [Terms of Use](https://offertrust-sable.vercel.app/terms-of-use.md): Evaluation and usage boundaries.

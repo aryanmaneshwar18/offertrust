@@ -16,6 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://offertrust-sable.vercel.app"),
   title: {
     default: "OfferTrust | Recruitment Trust Intelligence Network",
     template: "%s | OfferTrust",
@@ -23,6 +24,23 @@ export const metadata: Metadata = {
   description:
     "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
   applicationName: "OfferTrust",
+  alternates: {
+    canonical: "./",
+  },
+  openGraph: {
+    title: "OfferTrust | Recruitment Trust Intelligence Network",
+    description:
+      "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
+    url: "https://offertrust-sable.vercel.app",
+    siteName: "OfferTrust",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "OfferTrust | Recruitment Trust Intelligence Network",
+    description:
+      "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
+  },
   keywords: [
     "offer verification",
     "recruitment fraud detection",
@@ -59,6 +77,21 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "OfferTrust",
+              url: "https://offertrust-sable.vercel.app",
+              description:
+                "Cryptographic offer letter verification, recruiter authorization intelligence, domain authenticity checks, and recruitment fraud defense.",
+              dateModified: "2026-12-01",
+              sameAs: ["https://github.com/aryanmaneshwar18/offertrust"],
+            }),
+          }}
+        />
         <Providers>{children}</Providers>
       </body>
     </html>

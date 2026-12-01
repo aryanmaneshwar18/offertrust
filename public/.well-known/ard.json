@@ -1,0 +1,8 @@
+{
+  "version": "0.91",
+  "name": "offertrust-sable.vercel.app",
+  "description": "OfferTrust Recruitment Trust Intelligence Network: 10-stage offer letter verification, domain authenticity checks, and privacy-by-default compensation transparency.",
+  "llmstxt": "https://offertrust-sable.vercel.app/llms.txt",
+  "auth": "https://offertrust-sable.vercel.app/auth.md",
+  "sitemap": "https://offertrust-sable.vercel.app/sitemap.xml"
+}

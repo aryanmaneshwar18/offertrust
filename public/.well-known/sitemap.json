@@ -1,0 +1,12 @@
+{
+  "urls": [
+    { "loc": "https://offertrust-sable.vercel.app/", "lastmod": "2026-12-01", "priority": 1.0 },
+    { "loc": "https://offertrust-sable.vercel.app/how-it-works", "lastmod": "2026-12-01", "priority": 0.9 },
+    { "loc": "https://offertrust-sable.vercel.app/security", "lastmod": "2026-12-01", "priority": 0.9 },
+    { "loc": "https://offertrust-sable.vercel.app/verify", "lastmod": "2026-12-01", "priority": 0.9 },
+    { "loc": "https://offertrust-sable.vercel.app/organizations", "lastmod": "2026-12-01", "priority": 0.8 },
+    { "loc": "https://offertrust-sable.vercel.app/trust-network", "lastmod": "2026-12-01", "priority": 0.8 },
+    { "loc": "https://offertrust-sable.vercel.app/compensation", "lastmod": "2026-12-01", "priority": 0.7 },
+    { "loc": "https://offertrust-sable.vercel.app/fraud-reports", "lastmod": "2026-12-01", "priority": 0.7 }
+  ]
+}
